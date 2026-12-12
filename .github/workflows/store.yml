@@ -1,0 +1,45 @@
+name: Daily model store
+on:
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+  # A change to this job runs it once without publishing.
+  pull_request:
+    paths: [.github/workflows/store.yml]
+# Writes store/store.json (toskar-core#1529): Hugging Face's store listings
+# and known makers' and quantizers' new GGUF releases, as Toskar's store
+# reads them, with toskar-core's cmd/storegen. Toskar reads it for What's new
+# and in place of a listing Hugging Face doesn't answer. The commit is pushed
+# with the same deploy key as the ratings snapshot (SNAPSHOT_DEPLOY_KEY).
+permissions:
+  contents: read
+concurrency:
+  group: store
+jobs:
+  store:
+    runs-on: ${{ fromJSON(vars.TRUSTED_RUNS_ON || '"ubuntu-latest"') }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ssh-key: ${{ github.event_name != 'pull_request' && secrets.SNAPSHOT_DEPLOY_KEY || '' }}
+      - uses: actions/checkout@v7
+        with:
+          repository: yeixio/toskar-core
+          path: core
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+      - name: Read Hugging Face
+        working-directory: core
+        run: go run ./cmd/storegen -out "$GITHUB_WORKSPACE/store/store.json"
+      - name: Commit if anything changed
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "toskar-model-data[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add store/store.json
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Store $(date -u +%Y-%m-%d)"
+          git push
