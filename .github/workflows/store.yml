@@ -27,7 +27,7 @@ jobs:
         with:
           repository: yeixio/toskar-core
           path: core
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: core/go.mod
           cache-dependency-path: core/go.sum
