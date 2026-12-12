@@ -26,7 +26,6 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: yeixio/toskar-core
-          ref: claude/store-daily-1529
           path: core
       - uses: actions/setup-go@v7
         with:
