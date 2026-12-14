@@ -33,6 +33,10 @@ jobs:
           cache-dependency-path: core/go.sum
       - name: Read Hugging Face
         working-directory: core
+        # Signed in, the Hub's rate limit is far higher; without the secret
+        # storegen reads anonymously and waits out 429s.
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: go run ./cmd/storegen -out "$GITHUB_WORKSPACE/store/store.json"
       - name: Commit if anything changed
         if: github.event_name != 'pull_request'
