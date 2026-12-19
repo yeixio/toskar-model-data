@@ -1,24 +1,24 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T11:39:14Z",
+ "generated_at": "2026-12-19T11:00:11Z",
  "trending": [
   {
-   "id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf-q8-0",
-   "display_name": "Qwen4 35B A3B GSQ RCO",
-   "repo_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "filename": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
-   "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/resolve/main/ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
-   "size_bytes": 21760487616,
+   "id": "unsloth-qwen4-35b-a3b-gguf-q4-k-m",
+   "display_name": "Qwen4 35B A3B",
+   "repo_id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 23664328800,
    "parameters": "35B",
-   "variant": "Q8_0",
-   "downloads": 5775642,
+   "variant": "Q4_K_M",
+   "downloads": 36286946,
    "tags": [
     "vision"
    ],
-   "likes": 2485,
-   "created_at": "2026-12-05T18:27:15Z",
+   "likes": 4352,
+   "created_at": "2026-12-03T04:11:31Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+   "details_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
   },
   {
    "id": "atomicchat-qwen4-35b-a3b-uncensored-gguf-q4-k-m",
@@ -34,28 +34,28 @@
     "vision",
     "uncensored"
    ],
-   "likes": 4265,
+   "likes": 4306,
    "created_at": "2026-12-04T06:23:33Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
   },
   {
-   "id": "unsloth-qwen4-35b-a3b-gguf-q4-k-m",
-   "display_name": "Qwen4 35B A3B",
-   "repo_id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "filename": "UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 23664328800,
+   "id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf-q8-0",
+   "display_name": "Qwen4 35B A3B GSQ RCO",
+   "repo_id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "filename": "ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+   "source_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/resolve/main/ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf",
+   "size_bytes": 21760487616,
    "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 36286946,
+   "variant": "Q8_0",
+   "downloads": 5775642,
    "tags": [
     "vision"
    ],
-   "likes": 4301,
-   "created_at": "2026-12-03T04:11:31Z",
+   "likes": 2495,
+   "created_at": "2026-12-05T18:27:15Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+   "details_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
   },
   {
    "id": "unsloth-deepseek-v4-1-flash-1214-gguf-q8-0",
@@ -69,7 +69,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 407,
+   "likes": 456,
    "created_at": "2026-12-14T13:00:05Z",
    "license": "mit",
    "details_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
@@ -88,10 +88,45 @@
     "coding",
     "reasoning"
    ],
-   "likes": 451,
+   "likes": 489,
    "created_at": "2026-12-08T09:53:44Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF"
+  },
+  {
+   "id": "unsloth-muse-glimmer-1-5-30b-gguf-q4-k-xl",
+   "display_name": "Muse Glimmer 1.5 30B",
+   "repo_id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "filename": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+   "source_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/resolve/main/Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+   "size_bytes": 15686273120,
+   "parameters": "30B",
+   "variant": "Q4_K_XL",
+   "tags": [
+    "vision"
+   ],
+   "likes": 188,
+   "created_at": "2026-12-18T22:10:22Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+  },
+  {
+   "id": "strata-engine-qwen4-35b-a3b-strata-q8-0",
+   "display_name": "Qwen4 35B A3B Strata",
+   "repo_id": "strata-engine/Qwen4-35B-A3B-Strata",
+   "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
+   "source_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
+   "size_bytes": 21760423792,
+   "parameters": "35B",
+   "variant": "Q8_0",
+   "downloads": 2322089,
+   "tags": [
+    "general"
+   ],
+   "likes": 1262,
+   "created_at": "2026-12-04T05:44:10Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
   },
   {
    "id": "ego-ai-gemma-4-31b-persona-voice-gguf-q4-k-m",
@@ -107,28 +142,10 @@
     "general",
     "uncensored"
    ],
-   "likes": 367,
+   "likes": 388,
    "created_at": "2026-12-10T10:40:20Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
-  },
-  {
-   "id": "strata-engine-qwen4-35b-a3b-strata-q8-0",
-   "display_name": "Qwen4 35B A3B Strata",
-   "repo_id": "strata-engine/Qwen4-35B-A3B-Strata",
-   "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
-   "source_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
-   "size_bytes": 21760423792,
-   "parameters": "35B",
-   "variant": "Q8_0",
-   "downloads": 2322089,
-   "tags": [
-    "general"
-   ],
-   "likes": 1255,
-   "created_at": "2026-12-04T05:44:10Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
   },
   {
    "id": "huihui-ai-huihui-qwen4-35b-a3b-abliterated-gguf-q4-k-m",
@@ -145,47 +162,10 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 597,
+   "likes": 628,
    "created_at": "2026-12-09T08:05:01Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF"
-  },
-  {
-   "id": "sergiogmn-qwen4-35b-a3b-cyber-gguf-q4-k-m",
-   "display_name": "Qwen4 35B A3B Cyber",
-   "repo_id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
-   "filename": "Qwen4-35B-A3B-Cyber-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF/resolve/main/Qwen4-35B-A3B-Cyber-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 21371551584,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 1794919,
-   "tags": [
-    "vision"
-   ],
-   "likes": 674,
-   "created_at": "2026-12-07T23:56:07Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
-  },
-  {
-   "id": "nokeepai-qwen4-35b-a3b-unbound-gguf-q4-k-m",
-   "display_name": "Qwen4 35B A3B Unbound",
-   "repo_id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
-   "filename": "Q4_K_M-Paired/Qwen4-35B-A3B-Unbound-Q4_K_M-Paired-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF/resolve/main/Q4_K_M-Paired/Qwen4-35B-A3B-Unbound-Q4_K_M-Paired-00001-of-00002.gguf",
-   "size_bytes": 23984939136,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 2238115,
-   "tags": [
-    "vision",
-    "uncensored"
-   ],
-   "likes": 715,
-   "created_at": "2026-12-05T09:25:30Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
   },
   {
    "id": "os-software-qwen4-35b-a3b-uncensored-heretic-v3-gguf-q4-k-xl",
@@ -201,28 +181,65 @@
     "vision",
     "uncensored"
    ],
-   "likes": 427,
+   "likes": 468,
    "created_at": "2026-12-04T08:28:16Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF"
   },
   {
-   "id": "nanbeige-nanbeige4-3-3b-gguf-q4-k-m",
-   "display_name": "Nanbeige4.3 3B",
-   "repo_id": "Nanbeige/Nanbeige4.3-3B-GGUF",
-   "filename": "Nanbeige4.3-3B-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q4_K_M.gguf",
-   "size_bytes": 2793675360,
-   "parameters": "3B",
+   "id": "nokeepai-qwen4-35b-a3b-unbound-gguf-q4-k-m",
+   "display_name": "Qwen4 35B A3B Unbound",
+   "repo_id": "nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+   "filename": "Q4_K_M-Paired/Qwen4-35B-A3B-Unbound-Q4_K_M-Paired-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF/resolve/main/Q4_K_M-Paired/Qwen4-35B-A3B-Unbound-Q4_K_M-Paired-00001-of-00002.gguf",
+   "size_bytes": 23984939136,
+   "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 216768,
+   "downloads": 2238115,
    "tags": [
-    "general"
+    "vision",
+    "uncensored"
    ],
-   "likes": 461,
-   "created_at": "2026-12-08T01:37:23Z",
+   "likes": 742,
+   "created_at": "2026-12-05T09:25:30Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF"
+   "details_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
+  },
+  {
+   "id": "sergiogmn-qwen4-35b-a3b-cyber-gguf-q4-k-m",
+   "display_name": "Qwen4 35B A3B Cyber",
+   "repo_id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+   "filename": "Qwen4-35B-A3B-Cyber-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF/resolve/main/Qwen4-35B-A3B-Cyber-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 21371551584,
+   "parameters": "35B",
+   "variant": "Q4_K_M",
+   "downloads": 1794919,
+   "tags": [
+    "vision"
+   ],
+   "likes": 673,
+   "created_at": "2026-12-07T23:56:07Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF"
+  },
+  {
+   "id": "atomicchat-muse-glimmer-1-5-30b-uncensored-gguf-q4-k-m",
+   "display_name": "Muse Glimmer 1.5 30B Uncensored",
+   "repo_id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+   "filename": "Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF/resolve/main/Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf",
+   "size_bytes": 16935315808,
+   "parameters": "30B",
+   "variant": "Q4_K_M",
+   "tags": [
+    "vision",
+    "uncensored"
+   ],
+   "likes": 130,
+   "created_at": "2026-12-18T22:33:28Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF"
   },
   {
    "id": "quasar-qat-qwen4-35b-a3b-gguf-q4-k-m",
@@ -238,10 +255,46 @@
     "vision",
     "reasoning"
    ],
-   "likes": 125,
+   "likes": 133,
    "created_at": "2026-12-11T22:02:09Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF"
+  },
+  {
+   "id": "joshuaswarren-selfforge-35b-q4-k-m",
+   "display_name": "SelfForge 35B",
+   "repo_id": "joshuaswarren/SelfForge-35B",
+   "filename": "SelfForge-35B-gen3.2-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/main/SelfForge-35B-gen3.2-Q4_K_M.gguf",
+   "size_bytes": 36078192000,
+   "parameters": "35B",
+   "variant": "Q4_K_M",
+   "downloads": 362473,
+   "tags": [
+    "coding"
+   ],
+   "likes": 54,
+   "created_at": "2026-12-14T05:45:47Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
+  },
+  {
+   "id": "nanbeige-nanbeige4-3-3b-gguf-q4-k-m",
+   "display_name": "Nanbeige4.3 3B",
+   "repo_id": "Nanbeige/Nanbeige4.3-3B-GGUF",
+   "filename": "Nanbeige4.3-3B-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF/resolve/main/Nanbeige4.3-3B-Q4_K_M.gguf",
+   "size_bytes": 2793675360,
+   "parameters": "3B",
+   "variant": "Q4_K_M",
+   "downloads": 216768,
+   "tags": [
+    "general"
+   ],
+   "likes": 485,
+   "created_at": "2026-12-08T01:37:23Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF"
   },
   {
    "id": "sc117-qwen4-35b-a3b-abliterated-strata-q8-0",
@@ -257,10 +310,63 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 821,
+   "likes": 817,
    "created_at": "2026-12-04T19:15:06Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata"
+  },
+  {
+   "id": "atomicchat-nemochonk-nano-95b-a7b-gguf-q4-k-m",
+   "display_name": "NemoChonk Nano 95B A7B",
+   "repo_id": "AtomicChat/NemoChonk-Nano-95B-A7B-GGUF",
+   "filename": "NemoChonk-Nano-95B-A7B-Preview-Q4_K_M/NemoChonk-Nano-95B-A7B-Preview-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF/resolve/main/NemoChonk-Nano-95B-A7B-Preview-Q4_K_M/NemoChonk-Nano-95B-A7B-Preview-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 32013085984,
+   "parameters": "95B",
+   "variant": "Q4_K_M",
+   "tags": [
+    "vision"
+   ],
+   "likes": 56,
+   "created_at": "2026-12-17T16:58:01Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-GGUF"
+  },
+  {
+   "id": "atomicchat-nemochonk-nano-95b-a7b-uncensored-gguf-q4-k-m",
+   "display_name": "NemoChonk Nano 95B A7B Uncensored",
+   "repo_id": "AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF",
+   "filename": "NemoChonk-Nano-95B-A7B-Preview-Uncensored-Q4_K_M/NemoChonk-Nano-95B-A7B-Preview-Uncensored-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF/resolve/main/NemoChonk-Nano-95B-A7B-Preview-Uncensored-Q4_K_M/NemoChonk-Nano-95B-A7B-Preview-Uncensored-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 32013086016,
+   "parameters": "95B",
+   "variant": "Q4_K_M",
+   "tags": [
+    "vision",
+    "uncensored"
+   ],
+   "likes": 100,
+   "created_at": "2026-12-17T18:54:23Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/AtomicChat/NemoChonk-Nano-95B-A7B-Uncensored-GGUF"
+  },
+  {
+   "id": "peculiar-ragdoll-nail-qwen4-35b-a3b-gguf-q4-k-m",
+   "display_name": "Nail Qwen4 35B A3B",
+   "repo_id": "peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF",
+   "filename": "UD-Q4_K_M/Nail-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Nail-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 23664336384,
+   "parameters": "35B",
+   "variant": "Q4_K_M",
+   "downloads": 32926,
+   "tags": [
+    "vision"
+   ],
+   "likes": 46,
+   "created_at": "2026-12-12T16:58:05Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF"
   },
   {
    "id": "openuncensored-qwen4-35b-a3b-uncensored-gguf-q4-k-m",
@@ -276,7 +382,7 @@
     "vision",
     "uncensored"
    ],
-   "likes": 691,
+   "likes": 692,
    "created_at": "2026-12-04T04:50:13Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
@@ -295,28 +401,29 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 953,
+   "likes": 952,
    "created_at": "2026-12-04T06:33:16Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED"
   },
   {
-   "id": "joshuaswarren-selfforge-35b-q4-k-m",
-   "display_name": "SelfForge 35B",
-   "repo_id": "joshuaswarren/SelfForge-35B",
-   "filename": "SelfForge-35B-gen3.2-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/joshuaswarren/SelfForge-35B/resolve/main/SelfForge-35B-gen3.2-Q4_K_M.gguf",
-   "size_bytes": 36078192000,
+   "id": "quasar-qat-swift-qwen4-35b-a3b-gguf-q4-k-m",
+   "display_name": "Swift Qwen4 35B A3B",
+   "repo_id": "QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF",
+   "filename": "Swift-Qwen4-35B-A3B-QUASAR-Q4_K_M-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF/resolve/main/Swift-Qwen4-35B-A3B-QUASAR-Q4_K_M-00001-of-00002.gguf",
+   "size_bytes": 21539906272,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 362473,
+   "downloads": 61361,
    "tags": [
-    "coding"
+    "vision",
+    "reasoning"
    ],
-   "likes": 50,
-   "created_at": "2026-12-14T05:45:47Z",
+   "likes": 41,
+   "created_at": "2026-12-13T03:19:00Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/joshuaswarren/SelfForge-35B"
+   "details_url": "https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF"
   },
   {
    "id": "unsloth-inkling-2-mini-gguf-q4-k-m",
@@ -331,28 +438,27 @@
     "vision",
     "reasoning"
    ],
-   "likes": 2321,
+   "likes": 2315,
    "created_at": "2026-11-20T13:09:48Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
   },
   {
-   "id": "peculiar-ragdoll-nail-qwen4-35b-a3b-gguf-q4-k-m",
-   "display_name": "Nail Qwen4 35B A3B",
-   "repo_id": "peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF",
-   "filename": "UD-Q4_K_M/Nail-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF/resolve/main/UD-Q4_K_M/Nail-Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 23664336384,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 32926,
+   "id": "unsloth-qwen3-8-flash-next-gguf-q4-k-xl",
+   "display_name": "Qwen3.8 Flash Next",
+   "repo_id": "unsloth/Qwen3.8-Flash-Next-GGUF",
+   "filename": "UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
+   "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/main/UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
+   "size_bytes": 10946618,
+   "variant": "Q4_K_XL",
+   "downloads": 9188353,
    "tags": [
     "vision"
    ],
-   "likes": 44,
-   "created_at": "2026-12-12T16:58:05Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/peculiar-ragdoll/Nail-Qwen4-35B-A3B-GGUF"
+   "likes": 1903,
+   "created_at": "2026-08-26T12:29:32Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
   },
   {
    "id": "dealignai-qwen4-35b-a3b-uncensored-gguf-q4-k-m",
@@ -369,65 +475,10 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 623,
+   "likes": 626,
    "created_at": "2026-12-04T09:44:12Z",
    "license": "other",
    "details_url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF"
-  },
-  {
-   "id": "unsloth-qwen3-8-flash-next-gguf-q4-k-xl",
-   "display_name": "Qwen3.8 Flash Next",
-   "repo_id": "unsloth/Qwen3.8-Flash-Next-GGUF",
-   "filename": "UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
-   "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/main/UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
-   "size_bytes": 10946618,
-   "variant": "Q4_K_XL",
-   "downloads": 9045536,
-   "tags": [
-    "vision"
-   ],
-   "likes": 1901,
-   "created_at": "2026-08-26T12:29:32Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
-  },
-  {
-   "id": "quasar-qat-swift-qwen4-35b-a3b-gguf-q4-k-m",
-   "display_name": "Swift Qwen4 35B A3B",
-   "repo_id": "QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF",
-   "filename": "Swift-Qwen4-35B-A3B-QUASAR-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF/resolve/main/Swift-Qwen4-35B-A3B-QUASAR-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 21539906272,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 61361,
-   "tags": [
-    "vision",
-    "reasoning"
-   ],
-   "likes": 39,
-   "created_at": "2026-12-13T03:19:00Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "id": "kujirachan-qwen4-35b-a3b-chips-abliterated-gguf-q4-k-m",
-   "display_name": "Qwen4 35B A3B CHiPS Abliterated",
-   "repo_id": "Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF",
-   "filename": "Qwen4-35B-A3B-CHiPS-Abliterated-UD-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF/resolve/main/Qwen4-35B-A3B-CHiPS-Abliterated-UD-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 23664328800,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 661281,
-   "tags": [
-    "general",
-    "uncensored"
-   ],
-   "likes": 122,
-   "created_at": "2026-12-04T10:35:21Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/Kujirachan/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF"
   },
   {
    "id": "atomicchat-qwen4-35b-a3b-gguf-q4-k-m",
@@ -442,29 +493,29 @@
    "tags": [
     "vision"
    ],
-   "likes": 205,
+   "likes": 185,
    "created_at": "2026-12-04T06:14:07Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF"
   },
   {
-   "id": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf-q4-k-m",
-   "display_name": "Huihui Qwen3.8 27B abliterated",
-   "repo_id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
-   "filename": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF/resolve/main/Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
-   "size_bytes": 16551316384,
-   "parameters": "27B",
-   "variant": "Q4_K_M",
-   "downloads": 5412878,
+   "id": "os-software-swift-qwen4-35b-a3b-uncensored-heretic-gguf-q4-k-xl",
+   "display_name": "Swift Qwen4 35B A3B Uncensored Heretic",
+   "repo_id": "OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF",
+   "filename": "Swift-Qwen4-35B-A3B-Uncensored-Heretic-UD-Q4_K_XL-00001-of-00002.gguf",
+   "source_url": "https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF/resolve/main/Swift-Qwen4-35B-A3B-Uncensored-Heretic-UD-Q4_K_XL-00001-of-00002.gguf",
+   "size_bytes": 24719106144,
+   "parameters": "35B",
+   "variant": "Q4_K_XL",
+   "downloads": 270310,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 2928,
-   "created_at": "2026-08-16T13:18:55Z",
+   "likes": 52,
+   "created_at": "2026-12-12T07:04:03Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
+   "details_url": "https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF"
   },
   {
    "id": "davidau-qwen3-8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf-q4-k-m",
@@ -475,17 +526,54 @@
    "size_bytes": 18047253088,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 2854793,
+   "downloads": 2979491,
    "tags": [
     "coding",
     "vision",
     "reasoning",
     "uncensored"
    ],
-   "likes": 3823,
+   "likes": 3826,
    "created_at": "2026-09-01T07:01:09Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
+  },
+  {
+   "id": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf-q4-k-m",
+   "display_name": "Huihui Qwen3.8 27B abliterated",
+   "repo_id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+   "filename": "Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF/resolve/main/Huihui-Qwen3.8-27B-abliterated-UD-DW-Q4_K_M.gguf",
+   "size_bytes": 16551316384,
+   "parameters": "27B",
+   "variant": "Q4_K_M",
+   "downloads": 5492793,
+   "tags": [
+    "vision",
+    "uncensored"
+   ],
+   "likes": 2935,
+   "created_at": "2026-08-16T13:18:55Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
+  },
+  {
+   "id": "wonseokjayjung-zera-35b-gguf-q4-k-m",
+   "display_name": "ZERA 35B",
+   "repo_id": "WonseokJayJung/ZERA-35B-GGUF",
+   "filename": "ZERA-35B-v2-UD-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/WonseokJayJung/ZERA-35B-GGUF/resolve/main/ZERA-35B-v2-UD-Q4_K_M.gguf",
+   "size_bytes": 35184586912,
+   "parameters": "35B",
+   "variant": "Q4_K_M",
+   "downloads": 5804,
+   "tags": [
+    "vision"
+   ],
+   "likes": 26,
+   "created_at": "2026-12-13T03:38:49Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/WonseokJayJung/ZERA-35B-GGUF"
   },
   {
    "id": "davidau-qwen4-35b-a3b-turbo-brilliance-v2-0-200x-neo-gguf-q4-k-m",
@@ -503,47 +591,27 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 228,
+   "likes": 227,
    "created_at": "2026-12-04T05:56:03Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NEO-GGUF"
   },
   {
-   "id": "ista-daslab-inkling-2-mini-gsq-rco-gguf-q8-0",
-   "display_name": "Inkling 2 Mini GSQ RCO",
-   "repo_id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-   "filename": "dspark-Inkling-2-Mini-Q8_0.gguf",
-   "source_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/resolve/main/dspark-Inkling-2-Mini-Q8_0.gguf",
-   "size_bytes": 404128576,
-   "variant": "Q8_0",
-   "downloads": 495554,
+   "id": "aleph-alpha-bienenelfe-mini-gguf-q4-k-m",
+   "display_name": "Bienenelfe Mini",
+   "repo_id": "Aleph-Alpha/Bienenelfe-Mini-GGUF",
+   "filename": "Bienenelfe-Mini-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/resolve/main/Bienenelfe-Mini-Q4_K_M.gguf",
+   "size_bytes": 7999028928,
+   "variant": "Q4_K_M",
+   "downloads": 12999,
    "tags": [
-    "vision",
-    "reasoning"
+    "general"
    ],
-   "likes": 1190,
-   "created_at": "2026-11-26T13:01:01Z",
+   "likes": 27,
+   "created_at": "2026-12-10T16:01:26Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
-  },
-  {
-   "id": "os-software-swift-qwen4-35b-a3b-uncensored-heretic-gguf-q4-k-xl",
-   "display_name": "Swift Qwen4 35B A3B Uncensored Heretic",
-   "repo_id": "OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF",
-   "filename": "Swift-Qwen4-35B-A3B-Uncensored-Heretic-UD-Q4_K_XL-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF/resolve/main/Swift-Qwen4-35B-A3B-Uncensored-Heretic-UD-Q4_K_XL-00001-of-00002.gguf",
-   "size_bytes": 24719106144,
-   "parameters": "35B",
-   "variant": "Q4_K_XL",
-   "downloads": 270310,
-   "tags": [
-    "vision",
-    "uncensored"
-   ],
-   "likes": 44,
-   "created_at": "2026-12-12T07:04:03Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF"
+   "details_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF"
   },
   {
    "id": "ggml-org-qwen4-35b-a3b-gguf-q4-k-m",
@@ -564,76 +632,39 @@
    "details_url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
   },
   {
-   "id": "aleph-alpha-bienenelfe-mini-gguf-q4-k-m",
-   "display_name": "Bienenelfe Mini",
-   "repo_id": "Aleph-Alpha/Bienenelfe-Mini-GGUF",
-   "filename": "Bienenelfe-Mini-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF/resolve/main/Bienenelfe-Mini-Q4_K_M.gguf",
-   "size_bytes": 7999028928,
+   "id": "sabicap-sabi-noema-1-5-gguf-q4-k-m",
+   "display_name": "sabi noema 1.5",
+   "repo_id": "sabicap/sabi-noema-1.5-GGUF",
+   "filename": "sabi-noema-1.5-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/sabicap/sabi-noema-1.5-GGUF/resolve/main/sabi-noema-1.5-Q4_K_M.gguf",
+   "size_bytes": 16595515648,
    "variant": "Q4_K_M",
-   "downloads": 12999,
-   "tags": [
-    "general"
-   ],
-   "likes": 25,
-   "created_at": "2026-12-10T16:01:26Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF"
-  },
-  {
-   "id": "wonseokjayjung-zera-35b-gguf-q4-k-m",
-   "display_name": "ZERA 35B",
-   "repo_id": "WonseokJayJung/ZERA-35B-GGUF",
-   "filename": "ZERA-35B-v2-UD-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/WonseokJayJung/ZERA-35B-GGUF/resolve/main/ZERA-35B-v2-UD-Q4_K_M.gguf",
-   "size_bytes": 35184586912,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 5804,
+   "downloads": 18842,
    "tags": [
     "vision"
    ],
-   "likes": 24,
-   "created_at": "2026-12-13T03:38:49Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/WonseokJayJung/ZERA-35B-GGUF"
-  },
-  {
-   "id": "unsloth-gemma-4-26b-a4b-it-gguf-q4-k-m",
-   "display_name": "gemma 4 26B A4B it",
-   "repo_id": "unsloth/gemma-4-26B-A4B-it-GGUF",
-   "filename": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
-   "size_bytes": 16947541728,
-   "parameters": "26B",
-   "variant": "Q4_K_M",
-   "downloads": 6185830,
-   "tags": [
-    "vision"
-   ],
-   "likes": 1417,
-   "created_at": "2026-04-01T14:42:29Z",
+   "likes": 23,
+   "created_at": "2026-11-20T20:38:41Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
+   "details_url": "https://huggingface.co/sabicap/sabi-noema-1.5-GGUF"
   },
   {
-   "id": "atomicchat-inkling-2-mini-uncensored-gguf-q8-0",
-   "display_name": "Inkling 2 Mini Uncensored",
-   "repo_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "filename": "Inkling-2-Mini-Uncensored-Q8_0.gguf",
-   "source_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF/resolve/main/Inkling-2-Mini-Uncensored-Q8_0.gguf",
-   "size_bytes": 27820099328,
+   "id": "ista-daslab-inkling-2-mini-gsq-rco-gguf-q8-0",
+   "display_name": "Inkling 2 Mini GSQ RCO",
+   "repo_id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "filename": "dspark-Inkling-2-Mini-Q8_0.gguf",
+   "source_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF/resolve/main/dspark-Inkling-2-Mini-Q8_0.gguf",
+   "size_bytes": 404128576,
    "variant": "Q8_0",
-   "downloads": 5943183,
+   "downloads": 495554,
    "tags": [
     "vision",
-    "reasoning",
-    "uncensored"
+    "reasoning"
    ],
-   "likes": 1389,
-   "created_at": "2026-11-20T20:42:23Z",
+   "likes": 1185,
+   "created_at": "2026-11-26T13:01:01Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
+   "details_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
   },
   {
    "id": "bartowski-ukisai-swift-qwen4-35b-a3b-gguf-q4-k-m",
@@ -655,24 +686,6 @@
    "details_url": "https://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF"
   },
   {
-   "id": "openbmb-minicpm5-15b-a2-5b-gguf-q4-k-m",
-   "display_name": "MiniCPM5 15B A2.5B",
-   "repo_id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
-   "filename": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF/resolve/main/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
-   "size_bytes": 9115883936,
-   "parameters": "15B",
-   "variant": "Q4_K_M",
-   "downloads": 314538,
-   "tags": [
-    "coding"
-   ],
-   "likes": 442,
-   "created_at": "2026-11-18T13:00:12Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
-  },
-  {
    "id": "0bserverx-qwen3-8-27b-heretic-abliterated-uncensored-gguf-q4-k-m",
    "display_name": "Qwen3.8 27B Heretic Abliterated Uncensored",
    "repo_id": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
@@ -681,15 +694,51 @@
    "size_bytes": 16547399968,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 4706519,
+   "downloads": 5086170,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 1038,
+   "likes": 1042,
    "created_at": "2026-08-14T18:48:26Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
+  },
+  {
+   "id": "mincofficial-minico-m2-1-7b-gguf-q4-k-m",
+   "display_name": "Minico M2 1.7B",
+   "repo_id": "Mincofficial/Minico-M2-1.7B-GGUF",
+   "filename": "Minico-M2-1.7B-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/Mincofficial/Minico-M2-1.7B-GGUF/resolve/main/Minico-M2-1.7B-Q4_K_M.gguf",
+   "size_bytes": 1099628576,
+   "parameters": "1.7B",
+   "variant": "Q4_K_M",
+   "downloads": 10414,
+   "tags": [
+    "reasoning"
+   ],
+   "likes": 21,
+   "created_at": "2026-12-12T23:24:13Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/Mincofficial/Minico-M2-1.7B-GGUF"
+  },
+  {
+   "id": "unsloth-gemma-4-26b-a4b-it-gguf-q4-k-m",
+   "display_name": "gemma 4 26B A4B it",
+   "repo_id": "unsloth/gemma-4-26B-A4B-it-GGUF",
+   "filename": "gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF/resolve/main/gemma-4-26B-A4B-it-UD-Q4_K_M.gguf",
+   "size_bytes": 16947541728,
+   "parameters": "26B",
+   "variant": "Q4_K_M",
+   "downloads": 5926078,
+   "tags": [
+    "vision"
+   ],
+   "likes": 1418,
+   "created_at": "2026-04-01T14:42:29Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
   },
   {
    "id": "ornith-ai-ornith-1-5-9b-gguf-q4-k-m",
@@ -700,11 +749,11 @@
    "size_bytes": 5780090816,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 5140064,
+   "downloads": 5152186,
    "tags": [
     "vision"
    ],
-   "likes": 3495,
+   "likes": 3497,
    "created_at": "2026-08-19T00:02:44Z",
    "license": "mit",
    "details_url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF"
@@ -722,102 +771,29 @@
    "tags": [
     "vision"
    ],
-   "likes": 800,
+   "likes": 801,
    "created_at": "2026-10-05T04:26:43Z",
    "license": "other",
    "details_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
   },
   {
-   "id": "nokeepai-qwen4-35b-a3b-unbound-strata-q8-0",
-   "display_name": "Qwen4 35B A3B Unbound Strata",
-   "repo_id": "nokeepai/Qwen4-35B-A3B-Unbound-Strata",
-   "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
-   "source_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
-   "size_bytes": 21760423792,
-   "parameters": "35B",
+   "id": "atomicchat-inkling-2-mini-uncensored-gguf-q8-0",
+   "display_name": "Inkling 2 Mini Uncensored",
+   "repo_id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "filename": "Inkling-2-Mini-Uncensored-Q8_0.gguf",
+   "source_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF/resolve/main/Inkling-2-Mini-Uncensored-Q8_0.gguf",
+   "size_bytes": 27820099328,
    "variant": "Q8_0",
-   "downloads": 153589,
-   "tags": [
-    "general",
-    "uncensored"
-   ],
-   "likes": 64,
-   "created_at": "2026-12-07T21:54:14Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata"
-  },
-  {
-   "id": "nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb-q4-k-m",
-   "display_name": "NVIDIA Nemotron 3.5 Bolt E2B 2GB",
-   "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
-   "filename": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/resolve/main/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
-   "size_bytes": 4094252352,
-   "parameters": "2B",
-   "variant": "Q4_K_M",
-   "downloads": 65375,
-   "tags": [
-    "general"
-   ],
-   "likes": 124,
-   "created_at": "2026-11-18T20:44:14Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
-  },
-  {
-   "id": "mincofficial-minico-m2-1-7b-gguf-q4-k-m",
-   "display_name": "Minico M2 1.7B",
-   "repo_id": "Mincofficial/Minico-M2-1.7B-GGUF",
-   "filename": "Minico-M2-1.7B-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/Mincofficial/Minico-M2-1.7B-GGUF/resolve/main/Minico-M2-1.7B-Q4_K_M.gguf",
-   "size_bytes": 1099628576,
-   "parameters": "1.7B",
-   "variant": "Q4_K_M",
-   "downloads": 10414,
-   "tags": [
-    "reasoning"
-   ],
-   "likes": 20,
-   "created_at": "2026-12-12T23:24:13Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/Mincofficial/Minico-M2-1.7B-GGUF"
-  },
-  {
-   "id": "bottlecapai-thinkingcap-qwen4-35b-a3b-gguf-q4-k-m",
-   "display_name": "ThinkingCap Qwen4 35B A3B",
-   "repo_id": "bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF",
-   "filename": "Q4_K_M/ThinkingCap-Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
-   "source_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF/resolve/main/Q4_K_M/ThinkingCap-Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
-   "size_bytes": 23664329088,
-   "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 44959,
+   "downloads": 5943183,
    "tags": [
     "vision",
-    "reasoning"
+    "reasoning",
+    "uncensored"
    ],
-   "likes": 36,
-   "created_at": "2026-12-09T19:31:19Z",
+   "likes": 1385,
+   "created_at": "2026-11-20T20:42:23Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF"
-  },
-  {
-   "id": "wolledotai-qwen4-35b-a3b-tablefree-gguf-q4-k-xl",
-   "display_name": "Qwen4 35B A3B TableFree",
-   "repo_id": "wolledotai/Qwen4-35B-A3B-TableFree-GGUF",
-   "filename": "wolle-one-checkpoint-Q4_K_XL.gguf",
-   "source_url": "https://huggingface.co/wolledotai/Qwen4-35B-A3B-TableFree-GGUF/resolve/main/wolle-one-checkpoint-Q4_K_XL.gguf",
-   "size_bytes": 22081317984,
-   "parameters": "35B",
-   "variant": "Q4_K_XL",
-   "downloads": 35979,
-   "tags": [
-    "vision"
-   ],
-   "likes": 18,
-   "created_at": "2026-12-09T22:28:02Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/wolledotai/Qwen4-35B-A3B-TableFree-GGUF"
+   "details_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
   },
   {
    "id": "benthecarman-qwen4-35b-a3b-uncensored-gguf-q4-k-m",
@@ -833,66 +809,83 @@
     "vision",
     "uncensored"
    ],
-   "likes": 37,
+   "likes": 38,
    "created_at": "2026-12-04T15:46:58Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF"
   },
   {
-   "id": "hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive-q4-k-m",
-   "display_name": "Gemma 4 E4B Uncensored HauhauCS Aggressive",
-   "repo_id": "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
-   "filename": "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive/resolve/main/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
-   "size_bytes": 5335285728,
-   "parameters": "4B",
-   "variant": "Q4_K_M",
-   "downloads": 668614,
-   "tags": [
-    "vision",
-    "uncensored"
-   ],
-   "likes": 1737,
-   "created_at": "2026-04-02T22:29:19Z",
-   "license": "gemma",
-   "details_url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"
-  },
-  {
-   "id": "akahsizrr-voltron-1-4-mini-gguf-q4-k-m",
-   "display_name": "voltron 1.4 mini",
-   "repo_id": "Akahsizrr/voltron-1.4-mini-GGUF",
-   "filename": "voltron-1.4-mini-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/Akahsizrr/voltron-1.4-mini-GGUF/resolve/main/voltron-1.4-mini-Q4_K_M.gguf",
-   "size_bytes": 1247083840,
-   "variant": "Q4_K_M",
-   "downloads": 4765,
-   "tags": [
-    "coding",
-    "reasoning"
-   ],
-   "likes": 17,
-   "created_at": "2026-12-16T23:31:36Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/Akahsizrr/voltron-1.4-mini-GGUF"
-  },
-  {
-   "id": "hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive-q4-k-m",
-   "display_name": "Qwen3.6 35B A3B Uncensored HauhauCS Aggressive",
-   "repo_id": "HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
-   "filename": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive/resolve/main/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
-   "size_bytes": 21166758016,
+   "id": "nokeepai-qwen4-35b-a3b-unbound-strata-q8-0",
+   "display_name": "Qwen4 35B A3B Unbound Strata",
+   "repo_id": "nokeepai/Qwen4-35B-A3B-Unbound-Strata",
+   "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
+   "source_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
+   "size_bytes": 21760423792,
    "parameters": "35B",
-   "variant": "Q4_K_M",
-   "downloads": 1813293,
+   "variant": "Q8_0",
+   "downloads": 153589,
    "tags": [
-    "vision",
+    "general",
     "uncensored"
    ],
-   "likes": 4235,
-   "created_at": "2026-04-17T00:15:26Z",
+   "likes": 66,
+   "created_at": "2026-12-07T21:54:14Z",
    "license": "apache-2.0",
-   "details_url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
+   "details_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Strata"
+  },
+  {
+   "id": "openbmb-minicpm5-15b-a2-5b-gguf-q4-k-m",
+   "display_name": "MiniCPM5 15B A2.5B",
+   "repo_id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+   "filename": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF/resolve/main/MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+   "size_bytes": 9115883936,
+   "parameters": "15B",
+   "variant": "Q4_K_M",
+   "downloads": 314538,
+   "tags": [
+    "coding"
+   ],
+   "likes": 439,
+   "created_at": "2026-11-18T13:00:12Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
+  },
+  {
+   "id": "nvidia-nvidia-nemotron-3-5-bolt-e2b-2gb-q4-k-m",
+   "display_name": "NVIDIA Nemotron 3.5 Bolt E2B 2GB",
+   "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+   "filename": "Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB/resolve/main/Nemotron-3.5-Bolt-E2B-Q4_K_M.gguf",
+   "size_bytes": 4094252352,
+   "parameters": "2B",
+   "variant": "Q4_K_M",
+   "downloads": 65375,
+   "tags": [
+    "general"
+   ],
+   "likes": 125,
+   "created_at": "2026-11-18T20:44:14Z",
+   "license": "other",
+   "details_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+  },
+  {
+   "id": "huggingfaceswarms-smolswarm-9b-gguf-q4-k-m",
+   "display_name": "SmolSwarm 9B",
+   "repo_id": "HuggingFaceSwarms/SmolSwarm-9B-GGUF",
+   "filename": "SmolSwarm-9B-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B-GGUF/resolve/main/SmolSwarm-9B-Q4_K_M.gguf",
+   "size_bytes": 5680522464,
+   "parameters": "9B",
+   "variant": "Q4_K_M",
+   "downloads": 3670,
+   "tags": [
+    "vision"
+   ],
+   "likes": 18,
+   "created_at": "2026-12-15T11:41:36Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B-GGUF"
   }
  ],
  "liked": [
@@ -909,7 +902,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 4301,
+   "likes": 4352,
    "created_at": "2026-12-03T04:11:31Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
@@ -928,7 +921,7 @@
     "vision",
     "uncensored"
    ],
-   "likes": 4265,
+   "likes": 4306,
    "created_at": "2026-12-04T06:23:33Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF"
@@ -942,7 +935,7 @@
    "size_bytes": 21166758016,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 1813293,
+   "downloads": 1835958,
    "tags": [
     "vision",
     "uncensored"
@@ -961,14 +954,14 @@
    "size_bytes": 18047253088,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 2854793,
+   "downloads": 2979491,
    "tags": [
     "coding",
     "vision",
     "reasoning",
     "uncensored"
    ],
-   "likes": 3823,
+   "likes": 3826,
    "created_at": "2026-09-01T07:01:09Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
@@ -982,11 +975,11 @@
    "size_bytes": 5780090816,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 5140064,
+   "downloads": 5152186,
    "tags": [
     "vision"
    ],
-   "likes": 3495,
+   "likes": 3497,
    "created_at": "2026-08-19T00:02:44Z",
    "license": "mit",
    "details_url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF"
@@ -1000,12 +993,12 @@
    "size_bytes": 7381381664,
    "parameters": "12B",
    "variant": "Q4_K_M",
-   "downloads": 126527,
+   "downloads": 128093,
    "tags": [
     "coding",
     "reasoning"
    ],
-   "likes": 3029,
+   "likes": 3028,
    "created_at": "2026-06-10T07:24:02Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF"
@@ -1019,13 +1012,13 @@
    "size_bytes": 5629108896,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 105059,
+   "downloads": 108466,
    "tags": [
     "vision",
     "reasoning",
     "uncensored"
    ],
-   "likes": 2983,
+   "likes": 2984,
    "created_at": "2026-06-19T14:32:14Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF"
@@ -1039,12 +1032,12 @@
    "size_bytes": 16551316384,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 5412878,
+   "downloads": 5492793,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 2928,
+   "likes": 2935,
    "created_at": "2026-08-16T13:18:55Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF"
@@ -1062,7 +1055,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 2485,
+   "likes": 2495,
    "created_at": "2026-12-05T18:27:15Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
@@ -1076,7 +1069,7 @@
    "size_bytes": 18047255072,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 381773,
+   "downloads": 395781,
    "tags": [
     "coding",
     "vision",
@@ -1101,7 +1094,7 @@
     "vision",
     "reasoning"
    ],
-   "likes": 2321,
+   "likes": 2315,
    "created_at": "2026-11-20T13:09:48Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
@@ -1115,11 +1108,11 @@
    "size_bytes": 21713463040,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 4102323,
+   "downloads": 4121191,
    "tags": [
     "vision"
    ],
-   "likes": 2161,
+   "likes": 2162,
    "created_at": "2026-08-18T06:38:41Z",
    "license": "mit",
    "details_url": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-GGUF"
@@ -1133,7 +1126,7 @@
    "size_bytes": 16810714528,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 2143201,
+   "downloads": 2174632,
    "tags": [
     "vision",
     "uncensored"
@@ -1152,14 +1145,14 @@
    "size_bytes": 6828993824,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 2045396,
+   "downloads": 2064015,
    "tags": [
     "coding",
     "vision",
     "reasoning",
     "uncensored"
    ],
-   "likes": 1982,
+   "likes": 1984,
    "created_at": "2026-07-19T04:33:55Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF"
@@ -1172,11 +1165,11 @@
    "source_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF/resolve/main/UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
    "size_bytes": 10946618,
    "variant": "Q4_K_XL",
-   "downloads": 9045536,
+   "downloads": 9188353,
    "tags": [
     "vision"
    ],
-   "likes": 1901,
+   "likes": 1903,
    "created_at": "2026-08-26T12:29:32Z",
    "license": "other",
    "details_url": "https://huggingface.co/unsloth/Qwen3.8-Flash-Next-GGUF"
@@ -1190,7 +1183,7 @@
    "size_bytes": 22134528992,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 2299399,
+   "downloads": 2302651,
    "tags": [
     "vision"
    ],
@@ -1208,12 +1201,12 @@
    "size_bytes": 16810705952,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 724948,
+   "downloads": 720022,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 1829,
+   "likes": 1831,
    "created_at": "2026-08-19T14:53:08Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/OBLITERATUS/Qwen3.8-27B-OBLITERATED"
@@ -1227,11 +1220,11 @@
    "size_bytes": 7381381664,
    "parameters": "12B",
    "variant": "Q4_K_M",
-   "downloads": 74985,
+   "downloads": 76635,
    "tags": [
     "reasoning"
    ],
-   "likes": 1819,
+   "likes": 1818,
    "created_at": "2026-06-19T00:06:07Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF"
@@ -1245,12 +1238,12 @@
    "size_bytes": 5335285728,
    "parameters": "4B",
    "variant": "Q4_K_M",
-   "downloads": 668614,
+   "downloads": 682905,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 1737,
+   "likes": 1740,
    "created_at": "2026-04-02T22:29:19Z",
    "license": "gemma",
    "details_url": "https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"
@@ -1264,11 +1257,11 @@
    "size_bytes": 7625160864,
    "parameters": "12B",
    "variant": "Q4_K_M",
-   "downloads": 571314,
+   "downloads": 572887,
    "tags": [
     "general"
    ],
-   "likes": 1688,
+   "likes": 1689,
    "created_at": "2026-09-11T05:00:16Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/jialinyyzz/humanizer"
@@ -1282,7 +1275,7 @@
    "size_bytes": 21169117248,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 144540,
+   "downloads": 144393,
    "tags": [
     "vision",
     "uncensored"
@@ -1301,11 +1294,11 @@
    "size_bytes": 16947541728,
    "parameters": "26B",
    "variant": "Q4_K_M",
-   "downloads": 6185830,
+   "downloads": 5926078,
    "tags": [
     "vision"
    ],
-   "likes": 1417,
+   "likes": 1418,
    "created_at": "2026-04-01T14:42:29Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF"
@@ -1324,7 +1317,7 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 1389,
+   "likes": 1385,
    "created_at": "2026-11-20T20:42:23Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
@@ -1338,11 +1331,11 @@
    "size_bytes": 17106773120,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 62656,
+   "downloads": 63641,
    "tags": [
     "vision"
    ],
-   "likes": 1294,
+   "likes": 1293,
    "created_at": "2026-05-11T12:57:11Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3.6-27B-MTP-GGUF"
@@ -1360,7 +1353,7 @@
    "tags": [
     "general"
    ],
-   "likes": 1255,
+   "likes": 1262,
    "created_at": "2026-12-04T05:44:10Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata"
@@ -1374,11 +1367,11 @@
    "size_bytes": 18556689568,
    "parameters": "30B",
    "variant": "Q4_K_M",
-   "downloads": 1383017,
+   "downloads": 1411452,
    "tags": [
     "coding"
    ],
-   "likes": 1234,
+   "likes": 1233,
    "created_at": "2025-07-31T10:27:38Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
@@ -1392,11 +1385,11 @@
    "size_bytes": 5680522464,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 3487165,
+   "downloads": 3620059,
    "tags": [
     "vision"
    ],
-   "likes": 1206,
+   "likes": 1213,
    "created_at": "2026-02-28T14:04:29Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF"
@@ -1414,7 +1407,7 @@
     "vision",
     "reasoning"
    ],
-   "likes": 1190,
+   "likes": 1185,
    "created_at": "2026-11-26T13:01:01Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
@@ -1427,7 +1420,7 @@
    "source_url": "https://huggingface.co/unsloth/DeepSeek-R1-GGUF/resolve/main/DeepSeek-R1-Q4_K_M/DeepSeek-R1-Q4_K_M-00001-of-00009.gguf",
    "size_bytes": 48339779936,
    "variant": "Q4_K_M",
-   "downloads": 108633,
+   "downloads": 107866,
    "tags": [
     "coding",
     "reasoning"
@@ -1446,11 +1439,11 @@
    "size_bytes": 22663387424,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 3415824,
+   "downloads": 3381751,
    "tags": [
     "vision"
    ],
-   "likes": 1082,
+   "likes": 1081,
    "created_at": "2026-05-11T12:57:12Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF"
@@ -1464,7 +1457,7 @@
    "size_bytes": 21166757760,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 1147590,
+   "downloads": 1151002,
    "tags": [
     "general"
    ],
@@ -1482,12 +1475,12 @@
    "size_bytes": 16547399968,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 4706519,
+   "downloads": 5086170,
    "tags": [
     "vision",
     "uncensored"
    ],
-   "likes": 1038,
+   "likes": 1042,
    "created_at": "2026-08-14T18:48:26Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"
@@ -1501,7 +1494,7 @@
    "size_bytes": 16796015232,
    "parameters": "26B",
    "variant": "Q4_K_M",
-   "downloads": 25691,
+   "downloads": 25812,
    "tags": [
     "general",
     "uncensored"
@@ -1520,11 +1513,11 @@
    "size_bytes": 7121861440,
    "parameters": "12B",
    "variant": "Q4_K_M",
-   "downloads": 2278273,
+   "downloads": 2318284,
    "tags": [
     "vision"
    ],
-   "likes": 1013,
+   "likes": 1012,
    "created_at": "2026-05-29T11:25:59Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF"
@@ -1538,7 +1531,7 @@
    "size_bytes": 16817244384,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 360813,
+   "downloads": 365832,
    "tags": [
     "vision"
    ],
@@ -1546,6 +1539,24 @@
    "created_at": "2026-04-22T05:43:37Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF"
+  },
+  {
+   "id": "unsloth-gpt-oss-20b-gguf-q4-k-m",
+   "display_name": "gpt oss 20b",
+   "repo_id": "unsloth/gpt-oss-20b-GGUF",
+   "filename": "gpt-oss-20b-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-Q4_K_M.gguf",
+   "size_bytes": 11624759488,
+   "parameters": "20B",
+   "variant": "Q4_K_M",
+   "downloads": 556214,
+   "tags": [
+    "general"
+   ],
+   "likes": 952,
+   "created_at": "2025-08-05T17:12:17Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
   },
   {
    "id": "obliteratus-qwen4-35b-a3b-obliterated-q4-k-m",
@@ -1561,28 +1572,10 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 953,
+   "likes": 952,
    "created_at": "2026-12-04T06:33:16Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED"
-  },
-  {
-   "id": "unsloth-gpt-oss-20b-gguf-q4-k-m",
-   "display_name": "gpt oss 20b",
-   "repo_id": "unsloth/gpt-oss-20b-GGUF",
-   "filename": "gpt-oss-20b-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF/resolve/main/gpt-oss-20b-Q4_K_M.gguf",
-   "size_bytes": 11624759488,
-   "parameters": "20B",
-   "variant": "Q4_K_M",
-   "downloads": 551651,
-   "tags": [
-    "general"
-   ],
-   "likes": 950,
-   "created_at": "2025-08-05T17:12:17Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF"
   },
   {
    "id": "unsloth-qwen3-coder-next-gguf-q4-k-m",
@@ -1592,7 +1585,7 @@
    "source_url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/main/Qwen3-Coder-Next-UD-Q4_K_M.gguf",
    "size_bytes": 49301055488,
    "variant": "Q4_K_M",
-   "downloads": 287144,
+   "downloads": 295352,
    "tags": [
     "coding"
    ],
@@ -1610,11 +1603,11 @@
    "size_bytes": 22016023168,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 505551,
+   "downloads": 523047,
    "tags": [
     "vision"
    ],
-   "likes": 877,
+   "likes": 879,
    "created_at": "2026-02-24T14:48:31Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF"
@@ -1628,7 +1621,7 @@
    "size_bytes": 24253604896,
    "parameters": "40B",
    "variant": "Q4_K_M",
-   "downloads": 149107,
+   "downloads": 152928,
    "tags": [
     "coding",
     "vision",
@@ -1649,7 +1642,7 @@
    "size_bytes": 5335289792,
    "parameters": "4B",
    "variant": "Q4_K_M",
-   "downloads": 60886,
+   "downloads": 61469,
    "tags": [
     "vision",
     "uncensored"
@@ -1673,7 +1666,7 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 821,
+   "likes": 817,
    "created_at": "2026-12-04T19:15:06Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata"
@@ -1691,7 +1684,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 800,
+   "likes": 801,
    "created_at": "2026-10-05T04:26:43Z",
    "license": "other",
    "details_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB"
@@ -1704,32 +1697,14 @@
    "source_url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF/resolve/main/GLM-4.7-Flash-Q4_K_M.gguf",
    "size_bytes": 18312339808,
    "variant": "Q4_K_M",
-   "downloads": 289370,
+   "downloads": 292403,
    "tags": [
     "general"
    ],
-   "likes": 757,
+   "likes": 756,
    "created_at": "2026-01-20T00:14:42Z",
    "license": "mit",
    "details_url": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF"
-  },
-  {
-   "id": "unsloth-gemma-4-e4b-it-gguf-q4-k-m",
-   "display_name": "gemma 4 E4B it",
-   "repo_id": "unsloth/gemma-4-E4B-it-GGUF",
-   "filename": "gemma-4-E4B-it-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_K_M.gguf",
-   "size_bytes": 4977171584,
-   "parameters": "4B",
-   "variant": "Q4_K_M",
-   "downloads": 1052054,
-   "tags": [
-    "vision"
-   ],
-   "likes": 728,
-   "created_at": "2026-04-01T14:42:04Z",
-   "license": "apache-2.0",
-   "details_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF"
   },
   {
    "id": "nokeepai-qwen4-35b-a3b-unbound-gguf-q4-k-m",
@@ -1745,10 +1720,28 @@
     "vision",
     "uncensored"
    ],
-   "likes": 715,
+   "likes": 742,
    "created_at": "2026-12-05T09:25:30Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF"
+  },
+  {
+   "id": "unsloth-gemma-4-e4b-it-gguf-q4-k-m",
+   "display_name": "gemma 4 E4B it",
+   "repo_id": "unsloth/gemma-4-E4B-it-GGUF",
+   "filename": "gemma-4-E4B-it-Q4_K_M.gguf",
+   "source_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF/resolve/main/gemma-4-E4B-it-Q4_K_M.gguf",
+   "size_bytes": 4977171584,
+   "parameters": "4B",
+   "variant": "Q4_K_M",
+   "downloads": 1075580,
+   "tags": [
+    "vision"
+   ],
+   "likes": 729,
+   "created_at": "2026-04-01T14:42:04Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/unsloth/gemma-4-E4B-it-GGUF"
   },
   {
    "id": "unsloth-gemma-4-31b-it-gguf-q4-k-m",
@@ -1759,7 +1752,7 @@
    "size_bytes": 18323733440,
    "parameters": "31B",
    "variant": "Q4_K_M",
-   "downloads": 889886,
+   "downloads": 908035,
    "tags": [
     "vision"
    ],
@@ -1777,7 +1770,7 @@
    "size_bytes": 3993201376,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 554516,
+   "downloads": 558241,
    "tags": [
     "coding"
    ],
@@ -1797,14 +1790,14 @@
    "size_bytes": 18047253088,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 2854793,
+   "downloads": 2979491,
    "tags": [
     "coding",
     "vision",
     "reasoning",
     "uncensored"
    ],
-   "likes": 3823,
+   "likes": 3826,
    "created_at": "2026-09-01T07:01:09Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF"
@@ -1818,12 +1811,12 @@
    "size_bytes": 7381381664,
    "parameters": "12B",
    "variant": "Q4_K_M",
-   "downloads": 126527,
+   "downloads": 128093,
    "tags": [
     "coding",
     "reasoning"
    ],
-   "likes": 3029,
+   "likes": 3028,
    "created_at": "2026-06-10T07:24:02Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF"
@@ -1837,11 +1830,11 @@
    "size_bytes": 18556689568,
    "parameters": "30B",
    "variant": "Q4_K_M",
-   "downloads": 1383017,
+   "downloads": 1411452,
    "tags": [
     "coding"
    ],
-   "likes": 1234,
+   "likes": 1233,
    "created_at": "2025-07-31T10:27:38Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-GGUF"
@@ -1854,7 +1847,7 @@
    "source_url": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF/resolve/main/Qwen3-Coder-Next-UD-Q4_K_M.gguf",
    "size_bytes": 49301055488,
    "variant": "Q4_K_M",
-   "downloads": 287144,
+   "downloads": 295352,
    "tags": [
     "coding"
    ],
@@ -1872,7 +1865,7 @@
    "size_bytes": 24253604896,
    "parameters": "40B",
    "variant": "Q4_K_M",
-   "downloads": 149107,
+   "downloads": 152928,
    "tags": [
     "coding",
     "vision",
@@ -1893,7 +1886,7 @@
    "size_bytes": 3993201376,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 554516,
+   "downloads": 558241,
    "tags": [
     "coding"
    ],
@@ -1911,7 +1904,7 @@
    "size_bytes": 1993390112,
    "parameters": "3B",
    "variant": "Q5_K_M",
-   "downloads": 18546,
+   "downloads": 18576,
    "tags": [
     "coding"
    ],
@@ -1928,13 +1921,13 @@
    "source_url": "https://huggingface.co/DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF/resolve/main/GLM-4.7-Flash-Uncen-Hrt-NEO-CODE-MAX-imat-D_AU-Q4_K_M.gguf",
    "size_bytes": 18506911680,
    "variant": "Q4_K_M",
-   "downloads": 41429,
+   "downloads": 41674,
    "tags": [
     "coding",
     "reasoning",
     "uncensored"
    ],
-   "likes": 456,
+   "likes": 457,
    "created_at": "2026-01-22T05:13:27Z",
    "license": "mit",
    "details_url": "https://huggingface.co/DavidAU/GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF"
@@ -1947,13 +1940,13 @@
    "source_url": "https://huggingface.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP/resolve/main/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP-Q4_K_M.gguf",
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 1223452,
+   "downloads": 1226518,
    "tags": [
     "coding",
     "vision",
     "uncensored"
    ],
-   "likes": 451,
+   "likes": 452,
    "created_at": "2026-08-31T23:57:36Z",
    "license": "mit",
    "details_url": "https://huggingface.co/peculiar-ragdoll/Cyber-Tiel-Coder-35B-A3B-GGUF-MTP"
@@ -1967,7 +1960,7 @@
    "size_bytes": 22360478080,
    "parameters": "35B",
    "variant": "Q4_K_XL",
-   "downloads": 404226,
+   "downloads": 407462,
    "tags": [
     "coding",
     "vision"
@@ -1986,7 +1979,7 @@
    "size_bytes": 16861398400,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 30971,
+   "downloads": 32073,
    "tags": [
     "coding",
     "vision",
@@ -2006,12 +1999,12 @@
    "source_url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP/resolve/main/Tiel-Coder-35B-A3B-GGUF-MTP-Q4_K_M.gguf",
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 2331642,
+   "downloads": 2341459,
    "tags": [
     "coding",
     "vision"
    ],
-   "likes": 360,
+   "likes": 359,
    "created_at": "2026-08-24T18:51:06Z",
    "license": "mit",
    "details_url": "https://huggingface.co/peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF-MTP"
@@ -2025,13 +2018,13 @@
    "size_bytes": 5629111264,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 10246,
+   "downloads": 10159,
    "tags": [
     "coding",
     "vision",
     "reasoning"
    ],
-   "likes": 357,
+   "likes": 356,
    "created_at": "2026-05-15T12:53:59Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/Jackrong/Qwopus3.5-9B-Coder-GGUF"
@@ -2064,7 +2057,7 @@
    "size_bytes": 16810711616,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 12429,
+   "downloads": 12588,
    "tags": [
     "coding",
     "vision",
@@ -2083,7 +2076,7 @@
    "source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next-GGUF/resolve/main/Qwen3-Coder-Next-Q4_K_M/Qwen3-Coder-Next-Q4_K_M-00001-of-00004.gguf",
    "size_bytes": 15524827040,
    "variant": "Q4_K_M",
-   "downloads": 70594,
+   "downloads": 71374,
    "tags": [
     "coding"
    ],
@@ -2101,7 +2094,7 @@
    "size_bytes": 8000444480,
    "parameters": "14B",
    "variant": "Q4_K_M",
-   "downloads": 162641,
+   "downloads": 166602,
    "tags": [
     "coding"
    ],
@@ -2138,7 +2131,7 @@
    "size_bytes": 21713462432,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 19560,
+   "downloads": 19421,
    "tags": [
     "coding",
     "vision",
@@ -2158,7 +2151,7 @@
    "size_bytes": 7990120512,
    "parameters": "32B",
    "variant": "Q4_K_M",
-   "downloads": 68245,
+   "downloads": 69499,
    "tags": [
     "coding"
    ],
@@ -2176,7 +2169,7 @@
    "size_bytes": 5780092832,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 8797,
+   "downloads": 8775,
    "tags": [
     "coding",
     "vision",
@@ -2196,7 +2189,7 @@
    "size_bytes": 13341237600,
    "parameters": "22B",
    "variant": "Q4_K_M",
-   "downloads": 5285,
+   "downloads": 5417,
    "tags": [
     "coding"
    ],
@@ -2213,11 +2206,11 @@
    "source_url": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/resolve/main/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
    "size_bytes": 10364416768,
    "variant": "Q4_K_M",
-   "downloads": 37460,
+   "downloads": 36400,
    "tags": [
     "coding"
    ],
-   "likes": 204,
+   "likes": 205,
    "created_at": "2024-06-17T14:35:57Z",
    "license": "other",
    "details_url": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF"
@@ -2231,7 +2224,7 @@
    "size_bytes": 2104932800,
    "parameters": "3B",
    "variant": "Q4_K_M",
-   "downloads": 118075,
+   "downloads": 119651,
    "tags": [
     "coding"
    ],
@@ -2248,7 +2241,7 @@
    "source_url": "https://huggingface.co/unsloth/Kimi-K2.7-Code-GGUF/resolve/main/UD-Q4_K_XL/Kimi-K2.7-Code-UD-Q4_K_XL-00001-of-00014.gguf",
    "size_bytes": 6912928,
    "variant": "Q4_K_XL",
-   "downloads": 17393,
+   "downloads": 17554,
    "tags": [
     "coding",
     "vision"
@@ -2267,11 +2260,11 @@
    "size_bytes": 1117320768,
    "parameters": "1.5B",
    "variant": "Q4_K_M",
-   "downloads": 189319,
+   "downloads": 193310,
    "tags": [
     "coding"
    ],
-   "likes": 196,
+   "likes": 197,
    "created_at": "2024-09-18T13:58:16Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF"
@@ -2285,7 +2278,7 @@
    "size_bytes": 397805248,
    "parameters": "0.5B",
    "variant": "Q4_K_M",
-   "downloads": 1028,
+   "downloads": 1000,
    "tags": [
     "coding"
    ],
@@ -2303,7 +2296,7 @@
    "size_bytes": 1708595936,
    "parameters": "3B",
    "variant": "Q4_K_M",
-   "downloads": 2032,
+   "downloads": 2003,
    "tags": [
     "coding"
    ],
@@ -2321,7 +2314,7 @@
    "size_bytes": 22134551552,
    "parameters": "35B",
    "variant": "Q4_K_M",
-   "downloads": 32916,
+   "downloads": 32527,
    "tags": [
     "coding",
     "vision",
@@ -2341,11 +2334,11 @@
    "size_bytes": 18556689760,
    "parameters": "30B",
    "variant": "Q4_K_M",
-   "downloads": 40222,
+   "downloads": 40350,
    "tags": [
     "coding"
    ],
-   "likes": 171,
+   "likes": 173,
    "created_at": "2025-07-31T10:32:57Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-1M-GGUF"
@@ -2359,7 +2352,7 @@
    "size_bytes": 4081095360,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 13121,
+   "downloads": 13395,
    "tags": [
     "coding"
    ],
@@ -2376,7 +2369,7 @@
    "source_url": "https://huggingface.co/bartowski/Kwaipilot_KAT-Coder-V2.5-Dev-GGUF/resolve/main/Kwaipilot_KAT-Coder-V2.5-Dev-Q4_K_M.gguf",
    "size_bytes": 21391448480,
    "variant": "Q4_K_M",
-   "downloads": 43670,
+   "downloads": 44176,
    "tags": [
     "coding"
    ],
@@ -2394,12 +2387,12 @@
    "size_bytes": 4683074400,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 90684,
+   "downloads": 91040,
    "tags": [
     "coding",
     "uncensored"
    ],
-   "likes": 143,
+   "likes": 146,
    "created_at": "2024-11-13T21:50:13Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-abliterated-GGUF"
@@ -2413,7 +2406,7 @@
    "size_bytes": 16810710112,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 6055,
+   "downloads": 6077,
    "tags": [
     "coding",
     "vision",
@@ -2433,7 +2426,7 @@
    "size_bytes": 2611783040,
    "parameters": "4B",
    "variant": "Q4_0",
-   "downloads": 11394,
+   "downloads": 11222,
    "tags": [
     "coding",
     "vision",
@@ -2452,7 +2445,7 @@
    "size_bytes": 4081095360,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 7048,
+   "downloads": 8094,
    "tags": [
     "coding"
    ],
@@ -2470,7 +2463,7 @@
    "size_bytes": 7866070016,
    "parameters": "13B",
    "variant": "Q4_K_M",
-   "downloads": 7655,
+   "downloads": 7826,
    "tags": [
     "coding"
    ],
@@ -2488,7 +2481,7 @@
    "size_bytes": 19851336672,
    "parameters": "32B",
    "variant": "Q4_K_M",
-   "downloads": 65958,
+   "downloads": 66801,
    "tags": [
     "coding"
    ],
@@ -2506,7 +2499,7 @@
    "size_bytes": 4683074336,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 6609,
+   "downloads": 6663,
    "tags": [
     "coding"
    ],
@@ -2524,7 +2517,7 @@
    "size_bytes": 4738590464,
    "parameters": "7B",
    "variant": "Q4_K_M",
-   "downloads": 1790,
+   "downloads": 1694,
    "tags": [
     "coding"
    ],
@@ -2542,7 +2535,7 @@
    "size_bytes": 20219900064,
    "parameters": "34B",
    "variant": "Q4_K_M",
-   "downloads": 9891,
+   "downloads": 10132,
    "tags": [
     "coding"
    ],
@@ -2560,7 +2553,7 @@
    "size_bytes": 8988111200,
    "parameters": "14B",
    "variant": "Q4_K_M",
-   "downloads": 76247,
+   "downloads": 77360,
    "tags": [
     "coding",
     "uncensored"
@@ -2579,7 +2572,7 @@
    "size_bytes": 5629109056,
    "parameters": "9B",
    "variant": "Q4_K_M",
-   "downloads": 5614,
+   "downloads": 5664,
    "tags": [
     "coding",
     "vision",
@@ -2598,7 +2591,7 @@
    "source_url": "https://huggingface.co/lmstudio-community/DeepSeek-Coder-V2-Lite-Instruct-GGUF/resolve/main/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
    "size_bytes": 10364416768,
    "variant": "Q4_K_M",
-   "downloads": 14397,
+   "downloads": 14487,
    "tags": [
     "coding"
    ],
@@ -2655,7 +2648,7 @@
    "size_bytes": 16547395776,
    "parameters": "27B",
    "variant": "Q4_K_M",
-   "downloads": 1570,
+   "downloads": 1449,
    "tags": [
     "coding",
     "vision",
@@ -2701,7 +2694,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 4301,
+   "likes": 4352,
    "created_at": "2026-12-03T04:11:31Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
@@ -2719,7 +2712,7 @@
     "vision",
     "reasoning"
    ],
-   "likes": 2321,
+   "likes": 2315,
    "created_at": "2026-11-20T13:09:48Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
@@ -2756,10 +2749,27 @@
     "vision",
     "uncensored"
    ],
-   "likes": 42,
+   "likes": 43,
    "created_at": "2026-12-04T08:36:50Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF"
+  },
+  {
+   "id": "unsloth-deepseek-v4-1-flash-1214-gguf-q8-0",
+   "display_name": "DeepSeek V4.1 Flash 1214",
+   "repo_id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "filename": "dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf",
+   "source_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/main/dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf",
+   "size_bytes": 7976914912,
+   "variant": "Q8_0",
+   "downloads": 1274213,
+   "tags": [
+    "vision"
+   ],
+   "likes": 456,
+   "created_at": "2026-12-14T13:00:05Z",
+   "license": "mit",
+   "details_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
   },
   {
    "id": "ggml-org-inkling-2-mini-gguf-q8-0",
@@ -2779,23 +2789,6 @@
    "details_url": "https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF"
   },
   {
-   "id": "unsloth-deepseek-v4-1-flash-1214-gguf-q8-0",
-   "display_name": "DeepSeek V4.1 Flash 1214",
-   "repo_id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-   "filename": "dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf",
-   "source_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/main/dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf",
-   "size_bytes": 7976914912,
-   "variant": "Q8_0",
-   "downloads": 1274213,
-   "tags": [
-    "vision"
-   ],
-   "likes": 407,
-   "created_at": "2026-12-14T13:00:05Z",
-   "license": "mit",
-   "details_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
-  },
-  {
    "id": "unsloth-medgemma-2-26b-a4b-it-gguf-q4-k-xl",
    "display_name": "medgemma 2 26B A4B it",
    "repo_id": "unsloth/medgemma-2-26B-A4B-it-GGUF",
@@ -2808,7 +2801,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 165,
+   "likes": 166,
    "created_at": "2026-12-02T14:37:26Z",
    "license": "other",
    "details_url": "https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF"
@@ -2880,7 +2873,7 @@
     "vision",
     "uncensored"
    ],
-   "likes": 18,
+   "likes": 20,
    "created_at": "2026-12-06T19:13:36Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF"
@@ -2900,7 +2893,7 @@
     "reasoning",
     "uncensored"
    ],
-   "likes": 22,
+   "likes": 23,
    "created_at": "2026-12-08T16:22:02Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/j4n4_Flux-35B-A3B-CyberAgent-GGUF"
@@ -2953,7 +2946,7 @@
    "tags": [
     "general"
    ],
-   "likes": 102,
+   "likes": 103,
    "created_at": "2026-12-02T13:51:21Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/unsloth/flint-v1.1-GGUF"
@@ -2971,7 +2964,7 @@
    "tags": [
     "coding"
    ],
-   "likes": 44,
+   "likes": 46,
    "created_at": "2026-12-03T15:00:05Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF"
@@ -2989,7 +2982,7 @@
    "tags": [
     "vision"
    ],
-   "likes": 15,
+   "likes": 16,
    "created_at": "2026-12-03T16:11:02Z",
    "license": "other",
    "details_url": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF"
@@ -3046,7 +3039,7 @@
    "tags": [
     "general"
    ],
-   "likes": 124,
+   "likes": 125,
    "created_at": "2026-11-18T20:44:14Z",
    "license": "other",
    "details_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
@@ -3287,6 +3280,23 @@
    "details_url": "https://huggingface.co/bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF"
   },
   {
+   "id": "unsloth-muse-glimmer-1-5-30b-gguf-q4-k-xl",
+   "display_name": "Muse Glimmer 1.5 30B",
+   "repo_id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "filename": "Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+   "source_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/resolve/main/Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf",
+   "size_bytes": 15686273120,
+   "parameters": "30B",
+   "variant": "Q4_K_XL",
+   "tags": [
+    "vision"
+   ],
+   "likes": 188,
+   "created_at": "2026-12-18T22:10:22Z",
+   "license": "apache-2.0",
+   "details_url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF"
+  },
+  {
    "id": "bartowski-inkling-2-mini-base-gguf-q4-k-m",
    "display_name": "Inkling 2 Mini Base",
    "repo_id": "bartowski/Inkling-2-Mini-Base-GGUF",
@@ -3299,27 +3309,10 @@
     "vision",
     "reasoning"
    ],
-   "likes": 2,
+   "likes": 3,
    "created_at": "2026-12-12T18:51:45Z",
    "license": "apache-2.0",
    "details_url": "https://huggingface.co/bartowski/Inkling-2-Mini-Base-GGUF"
-  },
-  {
-   "id": "bartowski-zhiman-ai-micius-flash-gguf-q4-k-m",
-   "display_name": "zhiman ai_Micius Flash",
-   "repo_id": "bartowski/zhiman-ai_Micius-Flash-GGUF",
-   "filename": "zhiman-ai_Micius-Flash-Q4_K_M.gguf",
-   "source_url": "https://huggingface.co/bartowski/zhiman-ai_Micius-Flash-GGUF/resolve/main/zhiman-ai_Micius-Flash-Q4_K_M.gguf",
-   "size_bytes": 17137833760,
-   "variant": "Q4_K_M",
-   "downloads": 13648,
-   "tags": [
-    "vision"
-   ],
-   "likes": 2,
-   "created_at": "2026-11-27T05:16:41Z",
-   "license": "other",
-   "details_url": "https://huggingface.co/bartowski/zhiman-ai_Micius-Flash-GGUF"
   },
   {
    "id": "bartowski-bottlecapai-thinkingcap-qwen4-35b-a3b-gguf-q4-k-m",
@@ -3580,7 +3573,7 @@
     "source_url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q4_K_M.gguf",
     "size_bytes": 84106624,
     "variant": "Q4_K_M",
-    "downloads": 376449,
+    "downloads": 375136,
     "tags": [
      "embedding"
     ],
@@ -3597,7 +3590,7 @@
     "source_url": "https://huggingface.co/unsloth/embeddinggemma-300m-GGUF/resolve/main/embeddinggemma-300M-Q8_0.gguf",
     "size_bytes": 328577056,
     "variant": "Q8_0",
-    "downloads": 12020,
+    "downloads": 11913,
     "tags": [
      "embedding"
     ],
@@ -3614,11 +3607,11 @@
     "source_url": "https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe-GGUF/resolve/main/nomic-embed-text-v2-moe.Q4_K_M.gguf",
     "size_bytes": 344120288,
     "variant": "Q4_K_M",
-    "downloads": 175520,
+    "downloads": 176314,
     "tags": [
      "embedding"
     ],
-    "likes": 82,
+    "likes": 81,
     "created_at": "2025-04-30T17:07:57Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe-GGUF"
@@ -3631,7 +3624,7 @@
     "source_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v1.5/resolve/main/gguf/snowflake-arctic-embed-m-v1.5-q8_0.gguf",
     "size_bytes": 117852672,
     "variant": "Q8_0",
-    "downloads": 73602,
+    "downloads": 73339,
     "tags": [
      "embedding"
     ],
@@ -3665,7 +3658,7 @@
     "source_url": "https://huggingface.co/gpustack/bge-m3-GGUF/resolve/main/bge-m3-Q4_K_M.gguf",
     "size_bytes": 437778496,
     "variant": "Q4_K_M",
-    "downloads": 58416,
+    "downloads": 59220,
     "tags": [
      "embedding"
     ],
@@ -3682,7 +3675,7 @@
     "source_url": "https://huggingface.co/SupraLabs/Supra-Title-350M-exp-GGUF/resolve/main/LiquidAI_LFM2.5-350M-Base_1781204855.Q4_K_M.gguf",
     "size_bytes": 229310880,
     "variant": "Q4_K_M",
-    "downloads": 1383,
+    "downloads": 1406,
     "tags": [
      "embedding"
     ],
@@ -3699,7 +3692,7 @@
     "source_url": "https://huggingface.co/LiquidAI/LFM2.5-Embedding-350M-GGUF/resolve/main/LFM2.5-Embedding-350M-Q4_K_M.gguf",
     "size_bytes": 229311232,
     "variant": "Q4_K_M",
-    "downloads": 5096,
+    "downloads": 5132,
     "tags": [
      "embedding"
     ],
@@ -3716,7 +3709,7 @@
     "source_url": "https://huggingface.co/mixedbread-ai/mxbai-embed-xsmall-v1/resolve/main/gguf/mxbai-embed-xsmall-v1-q8_0.gguf",
     "size_bytes": 30784160,
     "variant": "Q8_0",
-    "downloads": 58143,
+    "downloads": 59322,
     "tags": [
      "embedding"
     ],
@@ -3733,7 +3726,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-small-retrieval/resolve/main/v5-small-retrieval-Q4_K_M.gguf",
     "size_bytes": 396705152,
     "variant": "Q4_K_M",
-    "downloads": 147858,
+    "downloads": 147865,
     "tags": [
      "embedding"
     ],
@@ -3750,7 +3743,7 @@
     "source_url": "https://huggingface.co/LiquidAI/LFM2.5-ColBERT-350M-GGUF/resolve/main/LFM2.5-ColBERT-350M-Q4_K_M.gguf",
     "size_bytes": 228407552,
     "variant": "Q4_K_M",
-    "downloads": 1455,
+    "downloads": 1526,
     "tags": [
      "embedding"
     ],
@@ -3767,7 +3760,7 @@
     "source_url": "https://huggingface.co/kalle07/embedder_collection/resolve/main/jina-embeddings-558M-v3-F16.Q4_K_M.gguf",
     "size_bytes": 409175424,
     "variant": "Q4_K_M",
-    "downloads": 17659,
+    "downloads": 17730,
     "tags": [
      "embedding"
     ],
@@ -3784,7 +3777,7 @@
     "size_bytes": 1033066592,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1434,
+    "downloads": 1423,
     "tags": [
      "embedding"
     ],
@@ -3801,7 +3794,7 @@
     "source_url": "https://huggingface.co/second-state/All-MiniLM-L6-v2-Embedding-GGUF/resolve/main/all-MiniLM-L6-v2-Q4_K_M.gguf",
     "size_bytes": 20999104,
     "variant": "Q4_K_M",
-    "downloads": 148833,
+    "downloads": 149193,
     "tags": [
      "embedding"
     ],
@@ -3818,7 +3811,7 @@
     "source_url": "https://huggingface.co/ggml-org/bge-m3-Q8_0-GGUF/resolve/main/bge-m3-q8_0.gguf",
     "size_bytes": 634553760,
     "variant": "Q8_0",
-    "downloads": 31645,
+    "downloads": 30948,
     "tags": [
      "embedding"
     ],
@@ -3835,7 +3828,7 @@
     "source_url": "https://huggingface.co/evilfreelancer/FRIDA-GGUF/resolve/main/FRIDA-q8_0.gguf",
     "size_bytes": 880047744,
     "variant": "Q8_0",
-    "downloads": 1034,
+    "downloads": 1038,
     "tags": [
      "embedding"
     ],
@@ -3852,7 +3845,7 @@
     "source_url": "https://huggingface.co/ggml-org/embeddinggemma-300m-qat-q8_0-GGUF/resolve/main/embeddinggemma-300m-qat-Q8_0.gguf",
     "size_bytes": 328577056,
     "variant": "Q8_0",
-    "downloads": 28219,
+    "downloads": 28006,
     "tags": [
      "embedding"
     ],
@@ -3869,7 +3862,7 @@
     "source_url": "https://huggingface.co/LiquidAI/LFM2-ColBERT-350M-GGUF/resolve/main/LFM2-ColBERT-350M-Q4_K_M.gguf",
     "size_bytes": 228406880,
     "variant": "Q4_K_M",
-    "downloads": 1017,
+    "downloads": 988,
     "tags": [
      "embedding"
     ],
@@ -3886,7 +3879,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-nano-retrieval/resolve/main/v5-nano-retrieval-Q4_K_M.gguf",
     "size_bytes": 156966976,
     "variant": "Q4_K_M",
-    "downloads": 29427,
+    "downloads": 29361,
     "tags": [
      "embedding"
     ],
@@ -3903,7 +3896,7 @@
     "source_url": "https://huggingface.co/KimChen/bge-m3-GGUF/resolve/main/bge-m3-q4_k_m.gguf",
     "size_bytes": 437778496,
     "variant": "Q4_K_M",
-    "downloads": 2834,
+    "downloads": 2835,
     "tags": [
      "embedding"
     ],
@@ -3920,7 +3913,7 @@
     "source_url": "https://huggingface.co/ggml-org/Nomic-Embed-Text-V2-GGUF/resolve/main/nomic-embed-text-v2-moe-q8_0.gguf",
     "size_bytes": 512225120,
     "variant": "Q8_0",
-    "downloads": 1859,
+    "downloads": 1856,
     "tags": [
      "embedding"
     ],
@@ -3937,7 +3930,7 @@
     "source_url": "https://huggingface.co/vonjack/bge-m3-gguf/resolve/main/bge-m3-q8_0-bert_cpp.gguf",
     "size_bytes": 615542464,
     "variant": "Q8_0",
-    "downloads": 1254,
+    "downloads": 1430,
     "tags": [
      "embedding"
     ],
@@ -3954,7 +3947,7 @@
     "source_url": "https://huggingface.co/nomic-ai/nomic-embed-code-GGUF/resolve/main/nomic-embed-code.Q4_K_M.gguf",
     "size_bytes": 4376511808,
     "variant": "Q4_K_M",
-    "downloads": 2685,
+    "downloads": 2713,
     "tags": [
      "embedding"
     ],
@@ -3972,7 +3965,7 @@
     "size_bytes": 4368439520,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 3390,
+    "downloads": 3598,
     "tags": [
      "embedding"
     ],
@@ -3989,7 +3982,7 @@
     "source_url": "https://huggingface.co/Anbeeld/Qwen3.6-35B-A3B-DFlash-GGUF/resolve/main/Qwen3.6-35B-A3B-DFlash-Q4_K_M.gguf",
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 1432,
+    "downloads": 1346,
     "tags": [
      "embedding"
     ],
@@ -4040,7 +4033,7 @@
     "source_url": "https://huggingface.co/Casual-Autopsy/snowflake-arctic-embed-l-v2.0-gguf/resolve/main/snowflake-arctic-embed-l-v2.0-q4_k_m.gguf",
     "size_bytes": 437779488,
     "variant": "Q4_K_M",
-    "downloads": 2752,
+    "downloads": 2798,
     "tags": [
      "embedding"
     ],
@@ -4056,7 +4049,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-small-retrieval-GGUF/resolve/main/v5-small-retrieval-Q4_K_M.gguf",
     "size_bytes": 396705152,
     "variant": "Q4_K_M",
-    "downloads": 3775,
+    "downloads": 3797,
     "tags": [
      "embedding"
     ],
@@ -4073,7 +4066,7 @@
     "source_url": "https://huggingface.co/leliuga/all-MiniLM-L6-v2-GGUF/resolve/main/all-MiniLM-L6-v2.Q4_K_M.gguf",
     "size_bytes": 20999104,
     "variant": "Q4_K_M",
-    "downloads": 5055,
+    "downloads": 4959,
     "tags": [
      "embedding"
     ],
@@ -4090,7 +4083,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-small-text-matching/resolve/main/v5-small-text-matching-Q4_K_M.gguf",
     "size_bytes": 396705152,
     "variant": "Q4_K_M",
-    "downloads": 4188,
+    "downloads": 4165,
     "tags": [
      "embedding"
     ],
@@ -4125,7 +4118,7 @@
     "size_bytes": 396474560,
     "parameters": "0.6B",
     "variant": "Q4_K_M",
-    "downloads": 625,
+    "downloads": 629,
     "tags": [
      "embedding"
     ],
@@ -4143,7 +4136,7 @@
     "size_bytes": 1559772320,
     "parameters": "2B",
     "variant": "Q4_K_M",
-    "downloads": 1237,
+    "downloads": 1231,
     "tags": [
      "embedding"
     ],
@@ -4178,7 +4171,7 @@
     "source_url": "https://huggingface.co/ChristianAzinn/mxbai-embed-large-v1-gguf/resolve/main/mxbai-embed-large-v1.Q4_K_M.gguf",
     "size_bytes": 215891488,
     "variant": "Q4_K_M",
-    "downloads": 33903,
+    "downloads": 25430,
     "tags": [
      "embedding"
     ],
@@ -4195,7 +4188,7 @@
     "source_url": "https://huggingface.co/Anbeeld/Qwen3.5-9B-DFlash-GGUF/resolve/main/Qwen3.5-9B-DFlash-Q4_K_M.gguf",
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 3600,
+    "downloads": 3527,
     "tags": [
      "embedding"
     ],
@@ -4230,7 +4223,7 @@
     "size_bytes": 749352096,
     "parameters": "1B",
     "variant": "Q4_K_M",
-    "downloads": 15050,
+    "downloads": 11702,
     "tags": [
      "embedding"
     ],
@@ -4248,7 +4241,7 @@
     "size_bytes": 7161089856,
     "parameters": "7B",
     "variant": "Q8_0",
-    "downloads": 2504,
+    "downloads": 2533,
     "tags": [
      "embedding"
     ],
@@ -4264,7 +4257,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-small-clustering/resolve/main/v5-small-clustering-Q4_K_M.gguf",
     "size_bytes": 396705152,
     "variant": "Q4_K_M",
-    "downloads": 3614,
+    "downloads": 3641,
     "tags": [
      "embedding"
     ],
@@ -4282,7 +4275,7 @@
     "size_bytes": 396705600,
     "parameters": "0.6B",
     "variant": "Q4_K_M",
-    "downloads": 2105,
+    "downloads": 2099,
     "tags": [
      "embedding"
     ],
@@ -4299,7 +4292,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-omni-small-retrieval-GGUF/resolve/main/jina-embeddings-v5-omni-small-retrieval-Q4_K_M.gguf",
     "size_bytes": 396480576,
     "variant": "Q4_K_M",
-    "downloads": 2933,
+    "downloads": 3046,
     "tags": [
      "embedding"
     ],
@@ -4316,7 +4309,7 @@
     "source_url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1-GGUF/resolve/main/nomic-embed-text-v1.Q4_K_M.gguf",
     "size_bytes": 84106624,
     "variant": "Q4_K_M",
-    "downloads": 20271,
+    "downloads": 20999,
     "tags": [
      "embedding"
     ],
@@ -4333,7 +4326,7 @@
     "source_url": "https://huggingface.co/jinaai/jina-embeddings-v5-text-nano-text-matching/resolve/main/v5-nano-text-matching-Q4_K_M.gguf",
     "size_bytes": 156966976,
     "variant": "Q4_K_M",
-    "downloads": 3669,
+    "downloads": 3666,
     "tags": [
      "embedding"
     ],
@@ -4351,7 +4344,7 @@
     "size_bytes": 8048294912,
     "parameters": "8B",
     "variant": "Q8_0",
-    "downloads": 1160,
+    "downloads": 1173,
     "tags": [
      "embedding"
     ],
@@ -4368,7 +4361,7 @@
     "source_url": "https://huggingface.co/ggml-org/bge-small-en-v1.5-Q8_0-GGUF/resolve/main/bge-small-en-v1.5-q8_0.gguf",
     "size_bytes": 36685152,
     "variant": "Q8_0",
-    "downloads": 12338,
+    "downloads": 12463,
     "tags": [
      "embedding"
     ],
@@ -4388,7 +4381,7 @@
     "size_bytes": 5056982144,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 978,
+    "downloads": 952,
     "tags": [
      "general"
     ],
@@ -4406,7 +4399,7 @@
     "size_bytes": 5056982720,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 9542,
+    "downloads": 9223,
     "tags": [
      "general"
     ],
@@ -4424,7 +4417,7 @@
     "size_bytes": 21527051168,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 615,
+    "downloads": 627,
     "tags": [
      "general"
     ],
@@ -4442,7 +4435,7 @@
     "size_bytes": 19800833504,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 4188,
+    "downloads": 4223,
     "tags": [
      "general"
     ],
@@ -4460,7 +4453,7 @@
     "size_bytes": 21527051168,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 887,
+    "downloads": 890,
     "tags": [
      "general"
     ],
@@ -4478,7 +4471,7 @@
     "size_bytes": 4130400352,
     "parameters": "4B",
     "variant": "Q8_0",
-    "downloads": 1018,
+    "downloads": 1012,
     "tags": [
      "general"
     ],
@@ -4496,7 +4489,7 @@
     "size_bytes": 4368439456,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 1360,
+    "downloads": 1376,
     "tags": [
      "general"
     ],
@@ -4514,7 +4507,7 @@
     "size_bytes": 7300793664,
     "parameters": "12B",
     "variant": "Q4_K_M",
-    "downloads": 17040,
+    "downloads": 17311,
     "tags": [
      "general"
     ],
@@ -4532,7 +4525,7 @@
     "size_bytes": 5056982144,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 703,
+    "downloads": 684,
     "tags": [
      "general"
     ],
@@ -4550,7 +4543,7 @@
     "size_bytes": 4683071232,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 9179,
+    "downloads": 9186,
     "tags": [
      "general"
     ],
@@ -4568,7 +4561,7 @@
     "size_bytes": 16546704032,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 5343,
+    "downloads": 5909,
     "tags": [
      "general"
     ],
@@ -4576,23 +4569,6 @@
     "created_at": "2026-01-15T18:11:41Z",
     "license": "gemma",
     "details_url": "https://huggingface.co/bullerwins/translategemma-27b-it-GGUF"
-   },
-   {
-    "id": "bartowski-granite-embedding-278m-multilingual-gguf-q4-k-m",
-    "display_name": "granite embedding 278m multilingual",
-    "repo_id": "bartowski/granite-embedding-278m-multilingual-GGUF",
-    "filename": "granite-embedding-278m-multilingual-Q4_K_M.gguf",
-    "source_url": "https://huggingface.co/bartowski/granite-embedding-278m-multilingual-GGUF/resolve/main/granite-embedding-278m-multilingual-Q4_K_M.gguf",
-    "size_bytes": 218732192,
-    "variant": "Q4_K_M",
-    "downloads": 2567,
-    "tags": [
-     "general"
-    ],
-    "likes": 8,
-    "created_at": "2024-12-18T16:54:32Z",
-    "license": "apache-2.0",
-    "details_url": "https://huggingface.co/bartowski/granite-embedding-278m-multilingual-GGUF"
    },
    {
     "id": "17slever17-translate-gemma-4-sub-e4b-gguf-q4-k-xl",
@@ -4603,14 +4579,31 @@
     "size_bytes": 5126307008,
     "parameters": "4B",
     "variant": "Q4_K_XL",
-    "downloads": 2536,
+    "downloads": 2538,
     "tags": [
      "reasoning"
     ],
-    "likes": 8,
+    "likes": 9,
     "created_at": "2026-07-23T19:27:19Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/17slever17/translate-gemma-4-sub-e4b-GGUF"
+   },
+   {
+    "id": "bartowski-granite-embedding-278m-multilingual-gguf-q4-k-m",
+    "display_name": "granite embedding 278m multilingual",
+    "repo_id": "bartowski/granite-embedding-278m-multilingual-GGUF",
+    "filename": "granite-embedding-278m-multilingual-Q4_K_M.gguf",
+    "source_url": "https://huggingface.co/bartowski/granite-embedding-278m-multilingual-GGUF/resolve/main/granite-embedding-278m-multilingual-Q4_K_M.gguf",
+    "size_bytes": 218732192,
+    "variant": "Q4_K_M",
+    "downloads": 2596,
+    "tags": [
+     "general"
+    ],
+    "likes": 8,
+    "created_at": "2024-12-18T16:54:32Z",
+    "license": "apache-2.0",
+    "details_url": "https://huggingface.co/bartowski/granite-embedding-278m-multilingual-GGUF"
    },
    {
     "id": "quantfactory-aya-23-8b-gguf-q4-k-m",
@@ -4639,7 +4632,7 @@
     "size_bytes": 19800833248,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 1106,
+    "downloads": 1101,
     "tags": [
      "general"
     ],
@@ -4657,7 +4650,7 @@
     "size_bytes": 2489909312,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 57476,
+    "downloads": 59576,
     "tags": [
      "general"
     ],
@@ -4675,7 +4668,7 @@
     "size_bytes": 5056982464,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 1419,
+    "downloads": 1342,
     "tags": [
      "general"
     ],
@@ -4692,7 +4685,7 @@
     "source_url": "https://huggingface.co/bartowski/granite-embedding-107m-multilingual-GGUF/resolve/main/granite-embedding-107m-multilingual-Q4_K_M.gguf",
     "size_bytes": 117011136,
     "variant": "Q4_K_M",
-    "downloads": 15885,
+    "downloads": 16122,
     "tags": [
      "general"
     ],
@@ -4702,6 +4695,25 @@
     "details_url": "https://huggingface.co/bartowski/granite-embedding-107m-multilingual-GGUF"
    },
    {
+    "id": "creejee-swift-qwen4-35b-a3b-heretic-cyber-multilingual-fix-gguf-q4-k-xl",
+    "display_name": "Swift Qwen4 35B A3B Heretic Cyber Multilingual Fix",
+    "repo_id": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
+    "filename": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+    "source_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF/resolve/main/UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf",
+    "size_bytes": 24842272992,
+    "parameters": "35B",
+    "variant": "Q4_K_XL",
+    "downloads": 9278,
+    "tags": [
+     "vision",
+     "uncensored"
+    ],
+    "likes": 5,
+    "created_at": "2026-12-14T00:54:42Z",
+    "license": "apache-2.0",
+    "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF"
+   },
+   {
     "id": "devquasar-coherelabs-command-a-translate-08-2025-gguf-q4-k-m",
     "display_name": "CohereLabs.command a translate 08 2025",
     "repo_id": "DevQuasar/CohereLabs.command-a-translate-08-2025-GGUF",
@@ -4709,7 +4721,7 @@
     "source_url": "https://huggingface.co/DevQuasar/CohereLabs.command-a-translate-08-2025-GGUF/resolve/main/CohereLabs.command-a-translate-08-2025.Q4_K_M-00001-of-00005.gguf",
     "size_bytes": 13850243520,
     "variant": "Q4_K_M",
-    "downloads": 4186,
+    "downloads": 4211,
     "tags": [
      "general"
     ],
@@ -4726,7 +4738,7 @@
     "size_bytes": 5056982464,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 866,
+    "downloads": 845,
     "tags": [
      "general"
     ],
@@ -4743,7 +4755,7 @@
     "source_url": "https://huggingface.co/lmstudio-community/granite-embedding-278m-multilingual-GGUF/resolve/main/granite-embedding-278m-multilingual-Q4_K_M.gguf",
     "size_bytes": 218732192,
     "variant": "Q4_K_M",
-    "downloads": 4529,
+    "downloads": 4544,
     "tags": [
      "general"
     ],
@@ -4761,7 +4773,7 @@
     "size_bytes": 30215581184,
     "parameters": "49B",
     "variant": "Q4_K_M",
-    "downloads": 5321,
+    "downloads": 5470,
     "tags": [
      "general"
     ],
@@ -4790,25 +4802,6 @@
     "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF"
    },
    {
-    "id": "creejee-swift-qwen4-35b-a3b-heretic-cyber-multilingual-fix-gguf-q4-k-xl",
-    "display_name": "Swift Qwen4 35B A3B Heretic Cyber Multilingual Fix",
-    "repo_id": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF",
-    "filename": "UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf",
-    "source_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF/resolve/main/UD-Q4_K_XL/Swift-Qwen4-35B-A3B-Heretic-Cyber-UD-Q4_K_XL-Multilingual-Fix-00001-of-00002.gguf",
-    "size_bytes": 24842272992,
-    "parameters": "35B",
-    "variant": "Q4_K_XL",
-    "downloads": 9278,
-    "tags": [
-     "vision",
-     "uncensored"
-    ],
-    "likes": 4,
-    "created_at": "2026-12-14T00:54:42Z",
-    "license": "apache-2.0",
-    "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Cyber-Multilingual-Fix-GGUF"
-   },
-   {
     "id": "nikolaykozloff-translategemma-12b-it-q8-0-gguf-q8-0",
     "display_name": "translategemma 12b it Q8_0",
     "repo_id": "NikolayKozloff/translategemma-12b-it-Q8_0-GGUF",
@@ -4817,7 +4810,7 @@
     "size_bytes": 12510210784,
     "parameters": "12B",
     "variant": "Q8_0",
-    "downloads": 308,
+    "downloads": 353,
     "tags": [
      "general"
     ],
@@ -4835,7 +4828,7 @@
     "size_bytes": 4368439488,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 1074,
+    "downloads": 1057,
     "tags": [
      "general"
     ],
@@ -4852,7 +4845,7 @@
     "source_url": "https://huggingface.co/lmstudio-community/granite-embedding-107m-multilingual-GGUF/resolve/main/granite-embedding-107m-multilingual-Q4_K_M.gguf",
     "size_bytes": 117011136,
     "variant": "Q4_K_M",
-    "downloads": 4554,
+    "downloads": 4624,
     "tags": [
      "general"
     ],
@@ -4870,7 +4863,7 @@
     "size_bytes": 672329792,
     "parameters": "0.8B",
     "variant": "Q4_K_M",
-    "downloads": 1846,
+    "downloads": 1849,
     "tags": [
      "general"
     ],
@@ -4888,7 +4881,7 @@
     "size_bytes": 4920733760,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 679,
+    "downloads": 650,
     "tags": [
      "general"
     ],
@@ -4977,7 +4970,7 @@
     "size_bytes": 2489909344,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 1269,
+    "downloads": 1271,
     "tags": [
      "general"
     ],
@@ -4994,7 +4987,7 @@
     "size_bytes": 1082015808,
     "parameters": "0.8B",
     "variant": "Q8_0",
-    "downloads": 749,
+    "downloads": 746,
     "tags": [
      "general"
     ],
@@ -5012,7 +5005,7 @@
     "size_bytes": 2552356928,
     "parameters": "2B",
     "variant": "Q8_0",
-    "downloads": 364,
+    "downloads": 370,
     "tags": [
      "general"
     ],
@@ -5030,7 +5023,7 @@
     "size_bytes": 1560461376,
     "parameters": "2B",
     "variant": "Q4_K_M",
-    "downloads": 560,
+    "downloads": 558,
     "tags": [
      "general"
     ],
@@ -5048,7 +5041,7 @@
     "size_bytes": 5157833664,
     "parameters": "4B",
     "variant": "Q8_0",
-    "downloads": 407,
+    "downloads": 388,
     "tags": [
      "general"
     ],
@@ -5066,7 +5059,7 @@
     "size_bytes": 3066385344,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 1421,
+    "downloads": 1424,
     "tags": [
      "general"
     ],
@@ -5084,7 +5077,7 @@
     "size_bytes": 28707970368,
     "parameters": "27B",
     "variant": "Q8_0",
-    "downloads": 389,
+    "downloads": 393,
     "tags": [
      "general"
     ],
@@ -5102,7 +5095,7 @@
     "size_bytes": 8445035104,
     "parameters": "12B",
     "variant": "Q5_K_M",
-    "downloads": 2159,
+    "downloads": 2120,
     "tags": [
      "general"
     ],
@@ -5120,7 +5113,7 @@
     "size_bytes": 7300776544,
     "parameters": "12B",
     "variant": "Q4_K_M",
-    "downloads": 1479,
+    "downloads": 1703,
     "tags": [
      "general"
     ],
@@ -5138,7 +5131,7 @@
     "size_bytes": 3184494816,
     "parameters": "2B",
     "variant": "Q4_K_XL",
-    "downloads": 1192,
+    "downloads": 1221,
     "tags": [
      "reasoning"
     ],
@@ -5156,7 +5149,7 @@
     "size_bytes": 21527050912,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 936,
+    "downloads": 939,
     "tags": [
      "general"
     ],
@@ -5219,23 +5212,22 @@
     "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Unsloth-UD-GGUF"
    },
    {
-    "id": "creejee-swift-qwen4-35b-a3b-heretic-multilingual-fix-strata-q8-0",
-    "display_name": "Swift Qwen4 35B A3B Heretic Multilingual Fix Strata",
-    "repo_id": "CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Strata",
+    "id": "creejee-swift-qwen4-35b-a3b-multilingual-fix-strata-q8-0",
+    "display_name": "Swift Qwen4 35B A3B Multilingual Fix Strata",
+    "repo_id": "CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Strata",
     "filename": "Qwen4-35B-A3B-PLE-Q8_0.gguf",
-    "source_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
+    "source_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Strata/resolve/main/Qwen4-35B-A3B-PLE-Q8_0.gguf",
     "size_bytes": 21760423792,
     "parameters": "35B",
     "variant": "Q8_0",
-    "downloads": 3139,
+    "downloads": 551,
     "tags": [
-     "vision",
-     "uncensored"
+     "vision"
     ],
     "likes": 1,
-    "created_at": "2026-12-13T14:35:54Z",
+    "created_at": "2026-12-13T04:12:27Z",
     "license": "apache-2.0",
-    "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Strata"
+    "details_url": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Strata"
    }
   ],
   "long_context": [
@@ -5248,13 +5240,13 @@
     "size_bytes": 5629108896,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 105059,
+    "downloads": 108466,
     "tags": [
      "vision",
      "reasoning",
      "uncensored"
     ],
-    "likes": 2983,
+    "likes": 2984,
     "created_at": "2026-06-19T14:32:14Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF"
@@ -5268,13 +5260,13 @@
     "size_bytes": 9786060960,
     "parameters": "9B",
     "variant": "Q8_0",
-    "downloads": 59656,
+    "downloads": 69427,
     "tags": [
      "vision",
      "reasoning",
      "uncensored"
     ],
-    "likes": 289,
+    "likes": 291,
     "created_at": "2026-06-25T17:36:44Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF"
@@ -5288,11 +5280,11 @@
     "size_bytes": 18556689760,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 40222,
+    "downloads": 40350,
     "tags": [
      "coding"
     ],
-    "likes": 171,
+    "likes": 173,
     "created_at": "2025-07-31T10:32:57Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/unsloth/Qwen3-Coder-30B-A3B-Instruct-1M-GGUF"
@@ -5306,7 +5298,7 @@
     "size_bytes": 6216967936,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 10734,
+    "downloads": 10508,
     "tags": [
      "vision",
      "reasoning",
@@ -5325,7 +5317,7 @@
     "source_url": "https://huggingface.co/Menlo/Jan-nano-128k-gguf/resolve/main/jan-nano-128k-Q4_K_M.gguf",
     "size_bytes": 2497280640,
     "variant": "Q4_K_M",
-    "downloads": 5290,
+    "downloads": 5336,
     "tags": [
      "general"
     ],
@@ -5342,7 +5334,7 @@
     "source_url": "https://huggingface.co/bartowski/Phi-3-medium-128k-instruct-GGUF/resolve/main/Phi-3-medium-128k-instruct-Q4_K_M.gguf",
     "size_bytes": 8566821952,
     "variant": "Q4_K_M",
-    "downloads": 8790,
+    "downloads": 8954,
     "tags": [
      "coding"
     ],
@@ -5360,7 +5352,7 @@
     "size_bytes": 18556687136,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 33122,
+    "downloads": 33322,
     "tags": [
      "general"
     ],
@@ -5378,7 +5370,7 @@
     "size_bytes": 8988110144,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 3163,
+    "downloads": 3133,
     "tags": [
      "reasoning"
     ],
@@ -5396,7 +5388,7 @@
     "size_bytes": 8988110912,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 22669,
+    "downloads": 22783,
     "tags": [
      "general"
     ],
@@ -5414,7 +5406,7 @@
     "size_bytes": 4683073888,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 10243,
+    "downloads": 10049,
     "tags": [
      "general"
     ],
@@ -5432,7 +5424,7 @@
     "size_bytes": 49973552608,
     "parameters": "480B",
     "variant": "Q4_K_M",
-    "downloads": 73752,
+    "downloads": 73928,
     "tags": [
      "coding"
     ],
@@ -5449,7 +5441,7 @@
     "source_url": "https://huggingface.co/Menlo/Lucy-128k-gguf/resolve/main/lucy_128k-Q4_K_M.gguf",
     "size_bytes": 1107410176,
     "variant": "Q4_K_M",
-    "downloads": 1864,
+    "downloads": 1848,
     "tags": [
      "general"
     ],
@@ -5467,7 +5459,7 @@
     "size_bytes": 4683074144,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 8937,
+    "downloads": 8993,
     "tags": [
      "general"
     ],
@@ -5485,7 +5477,7 @@
     "size_bytes": 18923763872,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 43263,
+    "downloads": 43698,
     "tags": [
      "reasoning",
      "uncensored"
@@ -5503,7 +5495,7 @@
     "source_url": "https://huggingface.co/QuantFactory/Phi-3-mini-128k-instruct-GGUF/resolve/main/Phi-3-mini-128k-instruct.Q4_K_M.gguf",
     "size_bytes": 2393231712,
     "variant": "Q4_K_M",
-    "downloads": 4059,
+    "downloads": 4048,
     "tags": [
      "coding"
     ],
@@ -5521,7 +5513,7 @@
     "size_bytes": 49944699872,
     "parameters": "235B",
     "variant": "Q4_K_M",
-    "downloads": 37522,
+    "downloads": 37772,
     "tags": [
      "general"
     ],
@@ -5529,23 +5521,6 @@
     "created_at": "2025-04-28T16:46:20Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/unsloth/Qwen3-235B-A22B-128K-GGUF"
-   },
-   {
-    "id": "bartowski-phi-3-1-mini-128k-instruct-gguf-q4-k-m",
-    "display_name": "Phi 3.1 mini 128k",
-    "repo_id": "bartowski/Phi-3.1-mini-128k-instruct-GGUF",
-    "filename": "Phi-3.1-mini-128k-instruct-Q4_K_M.gguf",
-    "source_url": "https://huggingface.co/bartowski/Phi-3.1-mini-128k-instruct-GGUF/resolve/main/Phi-3.1-mini-128k-instruct-Q4_K_M.gguf",
-    "size_bytes": 2393232640,
-    "variant": "Q4_K_M",
-    "downloads": 4621,
-    "tags": [
-     "coding"
-    ],
-    "likes": 36,
-    "created_at": "2024-07-04T10:40:33Z",
-    "license": "mit",
-    "details_url": "https://huggingface.co/bartowski/Phi-3.1-mini-128k-instruct-GGUF"
    },
    {
     "id": "ceistheslug-llama-3-taiwan-rp-nsfw-8b-128k-v1-gguf-q4-k-m",
@@ -5561,10 +5536,27 @@
      "general",
      "uncensored"
     ],
-    "likes": 36,
+    "likes": 37,
     "created_at": "2026-12-10T13:12:07Z",
     "license": "llama3",
     "details_url": "https://huggingface.co/Ceistheslug/Llama-3-Taiwan-RP-NSFW-8B-128k-v1-GGUF"
+   },
+   {
+    "id": "bartowski-phi-3-1-mini-128k-instruct-gguf-q4-k-m",
+    "display_name": "Phi 3.1 mini 128k",
+    "repo_id": "bartowski/Phi-3.1-mini-128k-instruct-GGUF",
+    "filename": "Phi-3.1-mini-128k-instruct-Q4_K_M.gguf",
+    "source_url": "https://huggingface.co/bartowski/Phi-3.1-mini-128k-instruct-GGUF/resolve/main/Phi-3.1-mini-128k-instruct-Q4_K_M.gguf",
+    "size_bytes": 2393232640,
+    "variant": "Q4_K_M",
+    "downloads": 4707,
+    "tags": [
+     "coding"
+    ],
+    "likes": 36,
+    "created_at": "2024-07-04T10:40:33Z",
+    "license": "mit",
+    "details_url": "https://huggingface.co/bartowski/Phi-3.1-mini-128k-instruct-GGUF"
    },
    {
     "id": "unsloth-jan-nano-128k-gguf-q4-k-m",
@@ -5574,7 +5566,7 @@
     "source_url": "https://huggingface.co/unsloth/Jan-nano-128k-GGUF/resolve/main/Jan-nano-128k-Q4_K_M.gguf",
     "size_bytes": 2497281152,
     "variant": "Q4_K_M",
-    "downloads": 8639,
+    "downloads": 8696,
     "tags": [
      "general"
     ],
@@ -5592,7 +5584,7 @@
     "size_bytes": 5027784736,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 10311,
+    "downloads": 10382,
     "tags": [
      "general"
     ],
@@ -5610,7 +5602,7 @@
     "size_bytes": 9001754208,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 8759,
+    "downloads": 8689,
     "tags": [
      "general"
     ],
@@ -5628,7 +5620,7 @@
     "size_bytes": 2497281504,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 7196,
+    "downloads": 7088,
     "tags": [
      "general"
     ],
@@ -5646,7 +5638,7 @@
     "size_bytes": 19762150272,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 12183,
+    "downloads": 12531,
     "tags": [
      "general"
     ],
@@ -5664,7 +5656,7 @@
     "size_bytes": 8988110624,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 5054,
+    "downloads": 5020,
     "tags": [
      "general"
     ],
@@ -5682,7 +5674,7 @@
     "size_bytes": 4920734848,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 2699,
+    "downloads": 2667,
     "tags": [
      "general",
      "uncensored"
@@ -5701,7 +5693,7 @@
     "size_bytes": 10014869120,
     "parameters": "16.5B",
     "variant": "Q4_K_M",
-    "downloads": 2279,
+    "downloads": 2276,
     "tags": [
      "general",
      "uncensored"
@@ -5720,7 +5712,7 @@
     "size_bytes": 5027786208,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 20883,
+    "downloads": 20722,
     "tags": [
      "vision",
      "reasoning"
@@ -5739,7 +5731,7 @@
     "size_bytes": 11955377760,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 1533,
+    "downloads": 1448,
     "tags": [
      "coding"
     ],
@@ -5757,7 +5749,7 @@
     "size_bytes": 5800608960,
     "parameters": "9B",
     "variant": "Q4_K_S",
-    "downloads": 2729,
+    "downloads": 2733,
     "tags": [
      "general"
     ],
@@ -5775,7 +5767,7 @@
     "size_bytes": 10014886208,
     "parameters": "16.5B",
     "variant": "Q4_K_M",
-    "downloads": 9399,
+    "downloads": 9452,
     "tags": [
      "general",
      "uncensored"
@@ -5813,7 +5805,7 @@
     "size_bytes": 16796015680,
     "parameters": "26B",
     "variant": "Q4_K_M",
-    "downloads": 2752,
+    "downloads": 2834,
     "tags": [
      "vision",
      "uncensored"
@@ -5832,7 +5824,7 @@
     "size_bytes": 21695617248,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 755,
+    "downloads": 757,
     "tags": [
      "vision",
      "uncensored"
@@ -5850,7 +5842,7 @@
     "source_url": "https://huggingface.co/satgeze/Qwen3.6-35B-Uncensored-HauhauCS-1M-GGUF/resolve/main/Qwen3.6-35B-Uncensored-HauhauCS-1M-Q4_K_M.gguf",
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 8527,
+    "downloads": 7661,
     "tags": [
      "vision",
      "uncensored"
@@ -5869,7 +5861,7 @@
     "size_bytes": 4661212096,
     "parameters": "8B",
     "variant": "Q4_0",
-    "downloads": 1277,
+    "downloads": 1281,
     "tags": [
      "general"
     ],
@@ -5887,7 +5879,7 @@
     "size_bytes": 4712768640,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 667,
+    "downloads": 689,
     "tags": [
      "general"
     ],
@@ -5905,7 +5897,7 @@
     "size_bytes": 5780091764,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 2940,
+    "downloads": 3073,
     "tags": [
      "vision",
      "reasoning",
@@ -5924,7 +5916,7 @@
     "source_url": "https://huggingface.co/satgeze/Ornith-1.0-35B-1M-GGUF/resolve/main/Ornith-1.0-35B-1M-Q4_K_M.gguf",
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 142129,
+    "downloads": 117431,
     "tags": [
      "vision"
     ],
@@ -5942,7 +5934,7 @@
     "size_bytes": 4920739296,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 302,
+    "downloads": 303,
     "tags": [
      "general"
     ],
@@ -5959,7 +5951,7 @@
     "source_url": "https://huggingface.co/Brian6145/Qwen3.6-27B-Claude-Opus-DeepSeek-Distilled-Imatrix-MTP-1M-GGUF/resolve/main/Qwen3.6-27B-Claude-Opus-DeepSeek-Distilled-Imatrix-MTP-1M-Q4_K_M.gguf",
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1601,
+    "downloads": 1592,
     "tags": [
      "general"
     ],
@@ -5976,7 +5968,7 @@
     "source_url": "https://huggingface.co/dranger003/LWM-Text-Chat-128K-iMat.GGUF/resolve/main/ggml-lwm-text-chat-128k-q4_k_m.gguf",
     "size_bytes": 4081004352,
     "variant": "Q4_K_M",
-    "downloads": 80,
+    "downloads": 84,
     "tags": [
      "general"
     ],
@@ -5994,7 +5986,7 @@
     "size_bytes": 6620358016,
     "parameters": "9B",
     "variant": "Q5_K_M",
-    "downloads": 596,
+    "downloads": 598,
     "tags": [
      "vision",
      "reasoning"
@@ -6012,7 +6004,7 @@
     "source_url": "https://huggingface.co/wepiqx/Qwythos-9B-Claude-Mythos-5-1M-MTP-SHQ8-GGUF/resolve/main/Qwythos-9B-Claude-Mythos-5-1M-MTP-SHQ8-Q4_K_M.gguf",
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 770,
+    "downloads": 774,
     "tags": [
      "vision",
      "reasoning"
@@ -6030,7 +6022,7 @@
     "source_url": "https://huggingface.co/satgeze/Ornith-1.0-9B-1M-GGUF/resolve/main/Ornith-1.0-9B-1M-Q4_K_M.gguf",
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 701,
+    "downloads": 704,
     "tags": [
      "vision"
     ],
@@ -6048,7 +6040,7 @@
     "size_bytes": 1107410784,
     "parameters": "2B",
     "variant": "Q4_K_M",
-    "downloads": 20424,
+    "downloads": 20587,
     "tags": [
      "vision"
     ],
@@ -6066,7 +6058,7 @@
     "size_bytes": 19762151712,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 20133,
+    "downloads": 20238,
     "tags": [
      "vision",
      "reasoning"
@@ -6085,7 +6077,7 @@
     "size_bytes": 18556688608,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 19681,
+    "downloads": 19917,
     "tags": [
      "vision",
      "reasoning"
@@ -6104,7 +6096,7 @@
     "size_bytes": 18556688160,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 21070,
+    "downloads": 21241,
     "tags": [
      "vision"
     ],
@@ -6124,7 +6116,7 @@
     "size_bytes": 24253604896,
     "parameters": "40B",
     "variant": "Q4_K_M",
-    "downloads": 149107,
+    "downloads": 152928,
     "tags": [
      "coding",
      "vision",
@@ -6145,12 +6137,12 @@
     "size_bytes": 16540267968,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 52880,
+    "downloads": 53721,
     "tags": [
      "vision",
      "reasoning"
     ],
-    "likes": 685,
+    "likes": 684,
     "created_at": "2026-02-27T11:53:53Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-GGUF"
@@ -6164,7 +6156,7 @@
     "size_bytes": 16547395008,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 15595,
+    "downloads": 15764,
     "tags": [
      "vision",
      "reasoning"
@@ -6183,7 +6175,7 @@
     "size_bytes": 5629105024,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 51404,
+    "downloads": 52433,
     "tags": [
      "vision",
      "reasoning"
@@ -6202,7 +6194,7 @@
     "size_bytes": 5627040640,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 33706,
+    "downloads": 35441,
     "tags": [
      "vision",
      "reasoning"
@@ -6221,7 +6213,7 @@
     "size_bytes": 9001754240,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 21375,
+    "downloads": 21167,
     "tags": [
      "reasoning"
     ],
@@ -6239,7 +6231,7 @@
     "size_bytes": 16547618112,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1305083,
+    "downloads": 1318180,
     "tags": [
      "coding",
      "vision",
@@ -6259,7 +6251,7 @@
     "size_bytes": 21166759104,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 21586,
+    "downloads": 22393,
     "tags": [
      "reasoning"
     ],
@@ -6295,7 +6287,7 @@
     "size_bytes": 19851335840,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 9338,
+    "downloads": 9381,
     "tags": [
      "general"
     ],
@@ -6313,11 +6305,11 @@
     "size_bytes": 688066496,
     "parameters": "1B",
     "variant": "Q4_K_M",
-    "downloads": 10211,
+    "downloads": 10263,
     "tags": [
      "reasoning"
     ],
-    "likes": 211,
+    "likes": 210,
     "created_at": "2026-07-03T09:24:41Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF"
@@ -6331,7 +6323,7 @@
     "size_bytes": 1270804416,
     "parameters": "2B",
     "variant": "Q4_K_M",
-    "downloads": 23457,
+    "downloads": 23028,
     "tags": [
      "vision",
      "reasoning"
@@ -6350,7 +6342,7 @@
     "size_bytes": 2707510080,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 100593,
+    "downloads": 108711,
     "tags": [
      "vision",
      "reasoning"
@@ -6369,7 +6361,7 @@
     "size_bytes": 806059360,
     "parameters": "1B",
     "variant": "Q4_K_M",
-    "downloads": 20064,
+    "downloads": 20867,
     "tags": [
      "reasoning",
      "uncensored"
@@ -6388,11 +6380,11 @@
     "size_bytes": 1153529184,
     "parameters": "1B",
     "variant": "Q8_0",
-    "downloads": 86344,
+    "downloads": 87148,
     "tags": [
      "reasoning"
     ],
-    "likes": 176,
+    "likes": 174,
     "created_at": "2026-07-13T14:28:08Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-V2-Thinking-GGUF"
@@ -6406,7 +6398,7 @@
     "size_bytes": 2708800320,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 17812,
+    "downloads": 18372,
     "tags": [
      "vision",
      "reasoning"
@@ -6425,7 +6417,7 @@
     "size_bytes": 19851336512,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 4507,
+    "downloads": 4532,
     "tags": [
      "general"
     ],
@@ -6443,7 +6435,7 @@
     "size_bytes": 6835971008,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 22387,
+    "downloads": 22046,
     "tags": [
      "coding",
      "vision",
@@ -6464,7 +6456,7 @@
     "size_bytes": 23887023552,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 50877,
+    "downloads": 53675,
     "tags": [
      "vision",
      "reasoning"
@@ -6483,12 +6475,12 @@
     "size_bytes": 7323108608,
     "parameters": "12B",
     "variant": "Q4_K_M",
-    "downloads": 12155,
+    "downloads": 12484,
     "tags": [
      "reasoning",
      "uncensored"
     ],
-    "likes": 130,
+    "likes": 129,
     "created_at": "2026-05-17T14:55:59Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/KevinJK51/Qwen3.6-12B-IQ-Ultra-Heretic-Uncensored-Thinking-V2-Hightop-GGUF"
@@ -6502,7 +6494,7 @@
     "size_bytes": 730899072,
     "parameters": "1.2B",
     "variant": "Q4_K_M",
-    "downloads": 163248,
+    "downloads": 174552,
     "tags": [
      "reasoning"
     ],
@@ -6520,7 +6512,7 @@
     "size_bytes": 19851336672,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 5839,
+    "downloads": 5922,
     "tags": [
      "general",
      "uncensored"
@@ -6539,7 +6531,7 @@
     "size_bytes": 17442400352,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1187707,
+    "downloads": 1192835,
     "tags": [
      "vision",
      "reasoning"
@@ -6557,7 +6549,7 @@
     "source_url": "https://huggingface.co/unsloth/Phi-4-reasoning-plus-GGUF/resolve/main/Phi-4-reasoning-plus-Q4_K_M.gguf",
     "size_bytes": 9053117120,
     "variant": "Q4_K_M",
-    "downloads": 13783,
+    "downloads": 13742,
     "tags": [
      "coding",
      "reasoning"
@@ -6576,7 +6568,7 @@
     "size_bytes": 19851336544,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 38802,
+    "downloads": 38852,
     "tags": [
      "general"
     ],
@@ -6594,7 +6586,7 @@
     "size_bytes": 34820885280,
     "parameters": "32B",
     "variant": "Q8_0",
-    "downloads": 389,
+    "downloads": 388,
     "tags": [
      "general"
     ],
@@ -6612,7 +6604,7 @@
     "size_bytes": 527499200,
     "parameters": "0.8B",
     "variant": "Q4_K_M",
-    "downloads": 11173,
+    "downloads": 11219,
     "tags": [
      "vision",
      "reasoning"
@@ -6648,7 +6640,7 @@
     "source_url": "https://huggingface.co/unsloth/Phi-4-mini-reasoning-GGUF/resolve/main/Phi-4-mini-reasoning-Q4_K_M.gguf",
     "size_bytes": 2491875232,
     "variant": "Q4_K_M",
-    "downloads": 27362,
+    "downloads": 27297,
     "tags": [
      "coding",
      "reasoning"
@@ -6667,7 +6659,7 @@
     "size_bytes": 19851336288,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 4627,
+    "downloads": 4700,
     "tags": [
      "general"
     ],
@@ -6685,7 +6677,7 @@
     "size_bytes": 48506101920,
     "parameters": "80B",
     "variant": "Q4_K_M",
-    "downloads": 99492,
+    "downloads": 100440,
     "tags": [
      "reasoning"
     ],
@@ -6703,7 +6695,7 @@
     "size_bytes": 2489895072,
     "parameters": "4B",
     "variant": "Q4_K_M",
-    "downloads": 6841,
+    "downloads": 6279,
     "tags": [
      "vision",
      "reasoning",
@@ -6723,7 +6715,7 @@
     "size_bytes": 17763159392,
     "parameters": "31B",
     "variant": "Q4_K_S",
-    "downloads": 12341,
+    "downloads": 12393,
     "tags": [
      "coding",
      "vision",
@@ -6744,7 +6736,7 @@
     "size_bytes": 14337713888,
     "parameters": "21B",
     "variant": "Q4_K_M",
-    "downloads": 13484,
+    "downloads": 13407,
     "tags": [
      "reasoning",
      "uncensored"
@@ -6763,7 +6755,7 @@
     "size_bytes": 13331018624,
     "parameters": "21B",
     "variant": "Q4_K_M",
-    "downloads": 19571,
+    "downloads": 19774,
     "tags": [
      "reasoning"
     ],
@@ -6800,7 +6792,7 @@
     "size_bytes": 16836927712,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 16569,
+    "downloads": 16681,
     "tags": [
      "coding",
      "vision",
@@ -6820,7 +6812,7 @@
     "size_bytes": 4280404672,
     "parameters": "4B",
     "variant": "Q8_0",
-    "downloads": 3300,
+    "downloads": 3230,
     "tags": [
      "reasoning",
      "uncensored"
@@ -6839,7 +6831,7 @@
     "size_bytes": 4280404704,
     "parameters": "4B",
     "variant": "Q8_0",
-    "downloads": 3073,
+    "downloads": 3129,
     "tags": [
      "reasoning"
     ],
@@ -6857,7 +6849,7 @@
     "size_bytes": 8071295040,
     "parameters": "12B",
     "variant": "Q4_K_M",
-    "downloads": 1653,
+    "downloads": 695,
     "tags": [
      "reasoning"
     ],
@@ -6875,7 +6867,7 @@
     "size_bytes": 5737239424,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 8110,
+    "downloads": 8148,
     "tags": [
      "vision",
      "reasoning"
@@ -6894,7 +6886,7 @@
     "size_bytes": 16547395424,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 13868,
+    "downloads": 14159,
     "tags": [
      "reasoning"
     ],
@@ -6912,7 +6904,7 @@
     "size_bytes": 18556688000,
     "parameters": "30B",
     "variant": "Q4_K_M",
-    "downloads": 20588,
+    "downloads": 20753,
     "tags": [
      "vision",
      "reasoning"
@@ -6931,7 +6923,7 @@
     "size_bytes": 8071294784,
     "parameters": "12B",
     "variant": "Q4_K_M",
-    "downloads": 1727,
+    "downloads": 1675,
     "tags": [
      "coding",
      "reasoning"
@@ -6950,7 +6942,7 @@
     "size_bytes": 6166574784,
     "parameters": "9B",
     "variant": "Q4_K_M",
-    "downloads": 8815,
+    "downloads": 9364,
     "tags": [
      "reasoning"
     ],
@@ -6968,7 +6960,7 @@
     "size_bytes": 10641833280,
     "parameters": "24B",
     "variant": "Q4_K_M",
-    "downloads": 5548,
+    "downloads": 5475,
     "tags": [
      "reasoning",
      "uncensored"
@@ -6987,7 +6979,7 @@
     "size_bytes": 19851336256,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 8013,
+    "downloads": 8160,
     "tags": [
      "general"
     ],
@@ -7005,7 +6997,7 @@
     "size_bytes": 19851335904,
     "parameters": "32B",
     "variant": "Q4_K_M",
-    "downloads": 1339,
+    "downloads": 2647,
     "tags": [
      "reasoning"
     ],
@@ -7024,12 +7016,12 @@
     "size_bytes": 21762145216,
     "parameters": "36B",
     "variant": "Q4_K_M",
-    "downloads": 21264,
+    "downloads": 23316,
     "tags": [
      "reasoning",
      "uncensored"
     ],
-    "likes": 109,
+    "likes": 110,
     "created_at": "2025-11-25T06:18:29Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/NousResearch/Hermes-4.3-36B-GGUF"
@@ -7042,7 +7034,7 @@
     "source_url": "https://huggingface.co/unsloth/functiongemma-270m-it-GGUF/resolve/main/functiongemma-270m-it-Q4_K_M.gguf",
     "size_bytes": 253127904,
     "variant": "Q4_K_M",
-    "downloads": 19012,
+    "downloads": 19590,
     "tags": [
      "general"
     ],
@@ -7060,11 +7052,11 @@
     "size_bytes": 688066560,
     "parameters": "1B",
     "variant": "Q4_K_M",
-    "downloads": 1733,
+    "downloads": 1754,
     "tags": [
      "general"
     ],
-    "likes": 81,
+    "likes": 82,
     "created_at": "2026-07-07T14:06:26Z",
     "license": "other",
     "details_url": "https://huggingface.co/ewin-reg/MiniCPM5-1B-Agentic-Tooluse-GGUF"
@@ -7078,7 +7070,7 @@
     "size_bytes": 9001753536,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 37759,
+    "downloads": 36249,
     "tags": [
      "general"
     ],
@@ -7095,7 +7087,7 @@
     "size_bytes": 730894048,
     "parameters": "1.2B",
     "variant": "Q4_K_M",
-    "downloads": 10014,
+    "downloads": 10136,
     "tags": [
      "general"
     ],
@@ -7113,7 +7105,7 @@
     "size_bytes": 7865956224,
     "parameters": "13B",
     "variant": "Q4_K_M",
-    "downloads": 4229,
+    "downloads": 4380,
     "tags": [
      "general"
     ],
@@ -7131,7 +7123,7 @@
     "size_bytes": 42520392960,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 343,
+    "downloads": 353,
     "tags": [
      "general"
     ],
@@ -7149,7 +7141,7 @@
     "size_bytes": 9001753472,
     "parameters": "14B",
     "variant": "Q4_K_M",
-    "downloads": 1952,
+    "downloads": 2000,
     "tags": [
      "coding",
      "vision",
@@ -7161,6 +7153,25 @@
     "details_url": "https://huggingface.co/mohammadjafari-dev/local-ai-toolkit"
    },
    {
+    "id": "bartowski-hermes-3-llama-3-1-8b-gguf-q4-k-m",
+    "display_name": "Hermes 3 Llama 3.1 8B",
+    "repo_id": "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+    "filename": "Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
+    "source_url": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/main/Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
+    "size_bytes": 4920734624,
+    "parameters": "8B",
+    "variant": "Q4_K_M",
+    "downloads": 10144,
+    "tags": [
+     "general",
+     "uncensored"
+    ],
+    "likes": 25,
+    "created_at": "2024-08-15T17:58:06Z",
+    "license": "llama3",
+    "details_url": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF"
+   },
+   {
     "id": "bartowski-nousresearch-hermes-4-3-36b-gguf-q4-k-m",
     "display_name": "NousResearch_Hermes 4.3 36B",
     "repo_id": "bartowski/NousResearch_Hermes-4.3-36B-GGUF",
@@ -7169,7 +7180,7 @@
     "size_bytes": 21762146144,
     "parameters": "36B",
     "variant": "Q4_K_M",
-    "downloads": 6818,
+    "downloads": 6804,
     "tags": [
      "reasoning",
      "uncensored"
@@ -7187,7 +7198,7 @@
     "source_url": "https://huggingface.co/billborkowski/llava-NousResearch_Nous-Hermes-2-Vision-GGUF/resolve/main/NousResearch_Nous-Hermes-2-Vision-GGUF_Q4_0.gguf",
     "size_bytes": 4108928000,
     "variant": "Q4_0",
-    "downloads": 1592,
+    "downloads": 1600,
     "tags": [
      "vision"
     ],
@@ -7195,44 +7206,6 @@
     "created_at": "2024-01-09T04:58:30Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/billborkowski/llava-NousResearch_Nous-Hermes-2-Vision-GGUF"
-   },
-   {
-    "id": "bartowski-hermes-3-llama-3-1-8b-gguf-q4-k-m",
-    "display_name": "Hermes 3 Llama 3.1 8B",
-    "repo_id": "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
-    "filename": "Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
-    "source_url": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF/resolve/main/Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
-    "size_bytes": 4920734624,
-    "parameters": "8B",
-    "variant": "Q4_K_M",
-    "downloads": 10621,
-    "tags": [
-     "general",
-     "uncensored"
-    ],
-    "likes": 24,
-    "created_at": "2024-08-15T17:58:06Z",
-    "license": "llama3",
-    "details_url": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF"
-   },
-   {
-    "id": "duoneural-lfm2-5-8b-a1b-hermes-agentic-coder-abliterated-v3-gguf-q4-k-m",
-    "display_name": "LFM2.5 8B A1B Hermes Agentic Coder Abliterated v3",
-    "repo_id": "DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
-    "filename": "LFM2.5-8B-A1B-Hermes-Abliterated-v3-G-TAP-v3-Q4_K_M.gguf",
-    "source_url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF/resolve/main/LFM2.5-8B-A1B-Hermes-Abliterated-v3-G-TAP-v3-Q4_K_M.gguf",
-    "size_bytes": 5155562304,
-    "parameters": "8B",
-    "variant": "Q4_K_M",
-    "downloads": 22936,
-    "tags": [
-     "coding",
-     "uncensored"
-    ],
-    "likes": 22,
-    "created_at": "2026-09-18T22:10:25Z",
-    "license": "apache-2.0",
-    "details_url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF"
    },
    {
     "id": "gestaltlabs-ornstein-hermes-3-6-27b-saber-gguf-q4-k-m",
@@ -7243,7 +7216,7 @@
     "size_bytes": 16547399744,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1436,
+    "downloads": 1428,
     "tags": [
      "general"
     ],
@@ -7251,6 +7224,25 @@
     "created_at": "2026-04-27T22:52:17Z",
     "license": "other",
     "details_url": "https://huggingface.co/GestaltLabs/Ornstein-Hermes-3.6-27B-SABER-GGUF"
+   },
+   {
+    "id": "duoneural-lfm2-5-8b-a1b-hermes-agentic-coder-abliterated-v3-gguf-q4-k-m",
+    "display_name": "LFM2.5 8B A1B Hermes Agentic Coder Abliterated v3",
+    "repo_id": "DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF",
+    "filename": "LFM2.5-8B-A1B-Hermes-Abliterated-v3-G-TAP-v3-Q4_K_M.gguf",
+    "source_url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF/resolve/main/LFM2.5-8B-A1B-Hermes-Abliterated-v3-G-TAP-v3-Q4_K_M.gguf",
+    "size_bytes": 5155562304,
+    "parameters": "8B",
+    "variant": "Q4_K_M",
+    "downloads": 23254,
+    "tags": [
+     "coding",
+     "uncensored"
+    ],
+    "likes": 21,
+    "created_at": "2026-09-18T22:10:25Z",
+    "license": "apache-2.0",
+    "details_url": "https://huggingface.co/DuoNeural/LFM2.5-8B-A1B-Hermes-Agentic-Coder-Abliterated-v3-GGUF"
    },
    {
     "id": "lmstudio-community-llama-3-groq-8b-tool-use-gguf-q4-k-m",
@@ -7261,7 +7253,7 @@
     "size_bytes": 4920768448,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 2498,
+    "downloads": 2497,
     "tags": [
      "general"
     ],
@@ -7279,7 +7271,7 @@
     "size_bytes": 21166757952,
     "parameters": "35B",
     "variant": "Q4_K_M",
-    "downloads": 5691,
+    "downloads": 6154,
     "tags": [
      "general"
     ],
@@ -7297,7 +7289,7 @@
     "size_bytes": 2019374176,
     "parameters": "3B",
     "variant": "Q4_K_M",
-    "downloads": 10258,
+    "downloads": 10337,
     "tags": [
      "general",
      "uncensored"
@@ -7315,7 +7307,7 @@
     "source_url": "https://huggingface.co/PsiPi/NousResearch_Nous-Hermes-2-Vision-GGUF/resolve/main/NousResearch_Nous-Hermes-2-Vision-GGUF_Q5_K_M.gguf",
     "size_bytes": 5131421696,
     "variant": "Q5_K_M",
-    "downloads": 769,
+    "downloads": 776,
     "tags": [
      "vision"
     ],
@@ -7333,7 +7325,7 @@
     "size_bytes": 4920733984,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 578,
+    "downloads": 609,
     "tags": [
      "general"
     ],
@@ -7350,7 +7342,7 @@
     "size_bytes": 4920741120,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 2883,
+    "downloads": 2920,
     "tags": [
      "reasoning",
      "uncensored"
@@ -7368,7 +7360,7 @@
     "size_bytes": 39740149152,
     "parameters": "405B",
     "variant": "Q4_K_M",
-    "downloads": 1272,
+    "downloads": 1312,
     "tags": [
      "general",
      "uncensored"
@@ -7387,7 +7379,7 @@
     "size_bytes": 688065856,
     "parameters": "1B",
     "variant": "Q4_K_M",
-    "downloads": 1001,
+    "downloads": 1009,
     "tags": [
      "general"
     ],
@@ -7404,7 +7396,7 @@
     "source_url": "https://huggingface.co/acon96/Home-FunctionGemma-270m/resolve/main/Home-FunctionGemma-270m.q5_k_m.gguf",
     "size_bytes": 260041728,
     "variant": "Q5_K_M",
-    "downloads": 2532,
+    "downloads": 2540,
     "tags": [
      "general"
     ],
@@ -7422,7 +7414,7 @@
     "size_bytes": 730894912,
     "parameters": "1.2B",
     "variant": "Q4_K_M",
-    "downloads": 2827,
+    "downloads": 2839,
     "tags": [
      "general"
     ],
@@ -7440,7 +7432,7 @@
     "size_bytes": 42520397472,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 6760,
+    "downloads": 6710,
     "tags": [
      "general"
     ],
@@ -7457,7 +7449,7 @@
     "size_bytes": 16547400096,
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 1033,
+    "downloads": 1032,
     "tags": [
      "general"
     ],
@@ -7475,7 +7467,7 @@
     "size_bytes": 4920768448,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 2074,
+    "downloads": 2088,
     "tags": [
      "general"
     ],
@@ -7492,7 +7484,7 @@
     "size_bytes": 42520461664,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 1365,
+    "downloads": 1355,
     "tags": [
      "general"
     ],
@@ -7510,7 +7502,7 @@
     "size_bytes": 42520393792,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 2339,
+    "downloads": 2369,
     "tags": [
      "general",
      "uncensored"
@@ -7528,7 +7520,7 @@
     "source_url": "https://huggingface.co/tooltd/Qwen3.6-27B-mini-IQ4-XS-MTP-16GB-VRAM-GGUF/resolve/main/Qwen3.6-27B-mini-IQ4-XS-MTP-16GB-VRAM-Q4_K_M.gguf",
     "parameters": "27B",
     "variant": "Q4_K_M",
-    "downloads": 212,
+    "downloads": 201,
     "tags": [
      "general"
     ],
@@ -7546,7 +7538,7 @@
     "size_bytes": 4920734400,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 7203,
+    "downloads": 7295,
     "tags": [
      "general"
     ],
@@ -7563,7 +7555,7 @@
     "size_bytes": 5540473184,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 3139,
+    "downloads": 3083,
     "tags": [
      "reasoning",
      "uncensored"
@@ -7581,7 +7573,7 @@
     "source_url": "https://huggingface.co/brokencircuitranch/gemma4-hermes-tools/resolve/main/gemma4-hermes-tools-Q4_K_M.gguf",
     "size_bytes": 16796014880,
     "variant": "Q4_K_M",
-    "downloads": 707,
+    "downloads": 704,
     "tags": [
      "general"
     ],
@@ -7599,7 +7591,7 @@
     "size_bytes": 6461849888,
     "parameters": "10.7B",
     "variant": "Q4_K_M",
-    "downloads": 319,
+    "downloads": 323,
     "tags": [
      "general"
     ],
@@ -7616,7 +7608,7 @@
     "source_url": "https://huggingface.co/nguyenthanhthuan/Llama_3.2_1B_Intruct_Tool_Calling_V2/resolve/main/Llama_3.2_1B_Intruct_Tool_Calling_V2.Q8_0.gguf",
     "size_bytes": 1321079552,
     "variant": "Q8_0",
-    "downloads": 663,
+    "downloads": 686,
     "tags": [
      "general"
     ],
@@ -7634,7 +7626,7 @@
     "size_bytes": 4920916576,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 731,
+    "downloads": 753,
     "tags": [
      "general"
     ],
@@ -7652,7 +7644,7 @@
     "size_bytes": 28937387456,
     "parameters": "27B",
     "variant": "Q8_0",
-    "downloads": 388,
+    "downloads": 383,
     "tags": [
      "general"
     ],
@@ -7670,7 +7662,7 @@
     "size_bytes": 13707406080,
     "parameters": "405B",
     "variant": "Q8_0",
-    "downloads": 171,
+    "downloads": 174,
     "tags": [
      "general",
      "uncensored"
@@ -7688,7 +7680,7 @@
     "size_bytes": 42520398368,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 8567,
+    "downloads": 8593,
     "tags": [
      "general"
     ],
@@ -7705,7 +7697,7 @@
     "size_bytes": 15805135360,
     "parameters": "20B",
     "variant": "Q4_K_M",
-    "downloads": 2061,
+    "downloads": 2073,
     "tags": [
      "reasoning"
     ],
@@ -7723,7 +7715,7 @@
     "size_bytes": 4369375296,
     "parameters": "7B",
     "variant": "Q4_K_M",
-    "downloads": 10383,
+    "downloads": 10320,
     "tags": [
      "coding"
     ],
@@ -7741,7 +7733,7 @@
     "size_bytes": 4921099744,
     "parameters": "8B",
     "variant": "Q4_K_M",
-    "downloads": 355,
+    "downloads": 336,
     "tags": [
      "general"
     ],
@@ -7774,7 +7766,7 @@
     "source_url": "https://huggingface.co/ggml-org/functiongemma-270m-it-GGUF/resolve/main/functiongemma-270m-it-q8_0.gguf",
     "size_bytes": 291557792,
     "variant": "Q8_0",
-    "downloads": 2480,
+    "downloads": 2492,
     "tags": [
      "general"
     ],
@@ -7782,6 +7774,25 @@
     "created_at": "2025-12-18T16:35:48Z",
     "license": "gemma",
     "details_url": "https://huggingface.co/ggml-org/functiongemma-270m-it-GGUF"
+   },
+   {
+    "id": "severian-nexus-ikm-roleplay-storywriter-hermes-2-pro-7b-gguf-q8-0",
+    "display_name": "Nexus IKM RolePlay StoryWriter Hermes 2 Pro 7B",
+    "repo_id": "Severian/Nexus-IKM-RolePlay-StoryWriter-Hermes-2-Pro-7B-GGUF",
+    "filename": "Nexus-IKM-Hermes-2-Pro-Mistral-7B-RolePlaying.Q8_0.gguf",
+    "source_url": "https://huggingface.co/Severian/Nexus-IKM-RolePlay-StoryWriter-Hermes-2-Pro-7B-GGUF/resolve/main/Nexus-IKM-Hermes-2-Pro-Mistral-7B-RolePlaying.Q8_0.gguf",
+    "size_bytes": 7696137056,
+    "parameters": "7B",
+    "variant": "Q8_0",
+    "downloads": 248,
+    "tags": [
+     "general",
+     "uncensored"
+    ],
+    "likes": 6,
+    "created_at": "2024-03-26T18:57:06Z",
+    "license": "mit",
+    "details_url": "https://huggingface.co/Severian/Nexus-IKM-RolePlay-StoryWriter-Hermes-2-Pro-7B-GGUF"
    },
    {
     "id": "bartowski-hermes-2-theta-llama-3-70b-gguf-q4-k-m",
@@ -7792,7 +7803,7 @@
     "size_bytes": 42520393248,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 1538,
+    "downloads": 1555,
     "tags": [
      "general"
     ],
@@ -7810,7 +7821,7 @@
     "size_bytes": 42520393920,
     "parameters": "70B",
     "variant": "Q4_K_M",
-    "downloads": 2488,
+    "downloads": 2512,
     "tags": [
      "general"
     ],
@@ -7827,7 +7838,7 @@
     "size_bytes": 49586050816,
     "parameters": "405B",
     "variant": "Q4_K_M",
-    "downloads": 2603,
+    "downloads": 2616,
     "tags": [
      "reasoning",
      "uncensored"
@@ -7855,24 +7866,6 @@
     "created_at": "2026-11-21T03:32:42Z",
     "license": "apache-2.0",
     "details_url": "https://huggingface.co/DocPerez/Qwen3.8-27B-Uncensored-hermes-Q4_K_M-GGUF"
-   },
-   {
-    "id": "ferry-el-kom-qwen3-8-4b-empero-v24-hermes-agentic-subagent-toolcalls-q4-k-m",
-    "display_name": "qwen3.8 4b empero v24 Hermes agentic subagent toolcalls",
-    "repo_id": "ferry-el-kom/qwen3.8-4b-empero-v24-Hermes-agentic-subagent-toolcalls",
-    "filename": "qwen3.8-4b-empero-v24-q4_K_M.gguf",
-    "source_url": "https://huggingface.co/ferry-el-kom/qwen3.8-4b-empero-v24-Hermes-agentic-subagent-toolcalls/resolve/main/qwen3.8-4b-empero-v24-q4_K_M.gguf",
-    "size_bytes": 2783442912,
-    "parameters": "4B",
-    "variant": "Q4_K_M",
-    "downloads": 2738,
-    "tags": [
-     "general"
-    ],
-    "likes": 5,
-    "created_at": "2026-11-15T08:03:26Z",
-    "license": "apache-2.0",
-    "details_url": "https://huggingface.co/ferry-el-kom/qwen3.8-4b-empero-v24-Hermes-agentic-subagent-toolcalls"
    }
   ]
  }
