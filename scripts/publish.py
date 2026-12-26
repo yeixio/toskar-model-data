@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Validate an aggregate snapshot and lay it out in this repository.
 
-    publish.py SNAPSHOT.json
+    publish.py SNAPSHOT.json [BENCHMARKS.json]
 
 Writes ratings/summary.json (the latest snapshot), one file per model
 configuration under models/<model>/, and snapshots/<date>.json. The snapshot
 must match schema/ratings-v1.schema.json; nothing is written otherwise.
+
+With the benchmark aggregates too, writes benchmarks/summary.json and
+benchmarks/snapshots/<date>.json. They must match
+schema/benchmarks-v1.schema.json, or nothing at all is written.
 """
 import json
 import pathlib
@@ -18,7 +22,18 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SAFE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 
 
-def main(path: str) -> int:
+def load_benchmarks(path: str) -> dict:
+    snap = json.loads(pathlib.Path(path).read_text())
+    schema = json.loads((ROOT / "schema" / "benchmarks-v1.schema.json").read_text())
+    jsonschema.validate(snap, schema)
+    for m in snap["models"]:
+        for s in m["speeds"]:
+            if s["tier"] == "exact" or s["people"] < snap["min_people"]:
+                raise SystemExit(f"refusing to publish the speeds of a small or exact cohort of {m['model']}")
+    return snap
+
+
+def main(path: str, benchmarks_path: str = "") -> int:
     snap = json.loads(pathlib.Path(path).read_text())
     schema = json.loads((ROOT / "schema" / "ratings-v1.schema.json").read_text())
     jsonschema.validate(snap, schema)
@@ -31,6 +46,8 @@ def main(path: str) -> int:
         for lang in m.get("languages", []):
             if lang["ratings"] < snap["min_ratings"]:
                 raise SystemExit(f"refusing to publish a small language cohort in {m['model']}")
+
+    benchmarks = load_benchmarks(benchmarks_path) if benchmarks_path else None
 
     def write(rel: str, data) -> None:
         p = ROOT / rel
@@ -58,8 +75,12 @@ def main(path: str) -> int:
         if d.is_dir() and not any(d.iterdir()):
             d.rmdir()
     print(f"published {len(snap['models'])} configurations for {date}")
+    if benchmarks:
+        write("benchmarks/summary.json", benchmarks)
+        write(f"benchmarks/snapshots/{benchmarks['generated_at'][:10]}.json", benchmarks)
+        print(f"published the speeds of {len(benchmarks['models'])} configurations")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(*sys.argv[1:3]))
