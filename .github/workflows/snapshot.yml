@@ -26,13 +26,30 @@ jobs:
       - run: pip install jsonschema==4.23.0
       - name: Fetch the public aggregates
         run: curl -fsS --max-time 60 "${{ vars.RATINGS_URL }}/v1/aggregates" -o /tmp/snapshot.json
+      # A service from before benchmarks were shared answers 404: the ratings
+      # are published alone. Any other failure fails the job.
+      - name: Fetch the public benchmark aggregates
+        run: |
+          rm -f /tmp/benchmarks.json
+          code="$(curl -sS --max-time 60 "${{ vars.RATINGS_URL }}/v1/benchmarks" -o /tmp/benchmarks.json -w '%{http_code}')"
+          case "$code" in
+            200) ;;
+            404) echo "this service doesn't take benchmarks yet"; rm -f /tmp/benchmarks.json ;;
+            *) echo "the service answered $code"; exit 1 ;;
+          esac
       - name: Validate and lay out
-        run: python3 scripts/publish.py /tmp/snapshot.json
+        run: |
+          if [ -f /tmp/benchmarks.json ]; then
+            python3 scripts/publish.py /tmp/snapshot.json /tmp/benchmarks.json
+          else
+            python3 scripts/publish.py /tmp/snapshot.json
+          fi
       - name: Commit if anything changed
         run: |
           git config user.name "toskar-model-data[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add ratings models snapshots
+          if [ -d benchmarks ]; then git add benchmarks; fi
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -m "Snapshot $(date -u +%Y-%m-%d)"
           git push

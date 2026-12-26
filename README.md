@@ -15,6 +15,9 @@ This repository holds **aggregates only**: averages and counts per model configu
 | `models/<model>/<quantization>-<runtime>-<backend>-<format>.json` | One configuration, such as `models/qwen2.5-coder-7b-instruct/q4_k_m-llamacpp-metal-gguf.json` |
 | `hardware/cohorts.json` | How hardware is grouped |
 | `snapshots/<date>.json` | Each day's snapshot, as published |
+| `schema/benchmarks-v1.schema.json` | The format of people's measured speeds, version 1 |
+| `benchmarks/summary.json` | The latest speeds people measured and shared, per configuration and hardware (from the first day anyone's can be published) |
+| `benchmarks/snapshots/<date>.json` | Each day's speeds, as published |
 | `quality/results.json` | Toskar's measured quality results, per model, computer, and date |
 | `quality/models.json` | The models quality runs work through, each one exact file |
 | `store/store.json` | The model store's listings and known makers' new releases, refreshed daily |
@@ -46,6 +49,27 @@ This repository holds **aggregates only**: averages and counts per model configu
 | `languages` | Ratings by the language the model was used in, such as `es`, for the configuration as a whole, from people who chose to say |
 | `median_*`, `*_rate` | From ratings whose authors chose to share runtime observations (`observed` of them) |
 
+## Speeds people measured
+
+`benchmarks/summary.json` answers "how fast does this model run on hardware like mine?", from benchmarks people ran in Toskar and chose to share. Hardware is grouped as for ratings.
+
+```json
+{"tier": "family", "cohort": "amd:rx-7900-xtx", "people": 6, "confidence": "early",
+ "prompt_band": "0-8k", "speculation": "none", "offload": "all",
+ "median_tokens_per_second": 62.5, "low_tokens_per_second": 61.3, "high_tokens_per_second": 63.8}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `people` | How many people measured it. Each counts once, with the median of what they sent. |
+| `prompt_band` | How many tokens the model read before it answered |
+| `speculation` | How it guessed ahead: `none`, `draft` (a small second model), `mtp` (its own prediction head), or `chat` (words already in the chat) |
+| `offload` | How much of the model was on the graphics card: `all`, `some`, or `none` |
+| `median_tokens_per_second` | What answers were written at |
+| `low_*`, `high_*` | A quarter were slower, and a quarter faster, than these; only with 5 people or more |
+
+Compare speeds only when `prompt_band`, `speculation`, and `offload` are the same. People measured these on their own computers, so they aren't a controlled test. Speeds far from others' on the same class of hardware are left out.
+
 ## Quality results
 
 `quality/results.json` holds what Toskar's own test runs measured, per model, computer, and date: how many cases passed in each suite, and how long a question took. It's `schema/quality-v1.schema.json`. Each row says the version of the method that measured it (`method_version`), since scores are only comparable within one version, and `submitted` marks a run someone sent us. It makes no ranking and draws no conclusions. Each row says where its run can be read, and scores from different computers or dates aren't the same test. The weekly quality run adds to it, and later people's own runs will too.
@@ -54,11 +78,11 @@ This repository holds **aggregates only**: averages and counts per model configu
 
 ## Privacy
 
-A cohort appears only with at least `min_ratings` (3) ratings, and exact-hardware cohorts, which are a machine's precise model and memory band, are never published. A language appears with the same minimum and is never split by hardware. The publish script refuses a snapshot that breaks either rule, or that doesn't match the schema. Ratings carry no names, addresses, prompts, responses, or files. See the [service's privacy notes](https://github.com/yeixio/toskar-ratings#privacy).
+A cohort appears only with at least `min_ratings` (3) ratings, or `min_people` (3) people for speeds, and exact-hardware cohorts, which are a machine's precise model and memory band, are never published. A language appears with the same minimum and is never split by hardware. The publish script refuses a snapshot that breaks either rule, or that doesn't match the schema. Ratings carry no names, addresses, prompts, responses, or files. See the [service's privacy notes](https://github.com/yeixio/toskar-ratings#privacy).
 
 ## Updating
 
-`.github/workflows/snapshot.yml` runs daily. It fetches `<RATINGS_URL>/v1/aggregates`, validates and lays it out with `scripts/publish.py`, and commits any change to `main`. The organization's ruleset requires a pull request for `main`, which deploy keys may bypass, so the push uses a deploy key with write access, stored as the secret `SNAPSHOT_DEPLOY_KEY`. The `RATINGS_URL` repository variable turns it on; until it is set the job does nothing.
+`.github/workflows/snapshot.yml` runs daily. It fetches `<RATINGS_URL>/v1/aggregates` and `/v1/benchmarks`, validates and lays it out with `scripts/publish.py`, and commits any change to `main`. The organization's ruleset requires a pull request for `main`, which deploy keys may bypass, so the push uses a deploy key with write access, stored as the secret `SNAPSHOT_DEPLOY_KEY`. The `RATINGS_URL` repository variable turns it on; until it is set the job does nothing.
 
 ## Support Toskar
 
@@ -68,7 +92,7 @@ Toskar's model data is free for anyone to use. If it's useful to you, you can [d
 
 ## Contributing
 
-The data here is published by a job, so don't edit the files under `ratings/`, `models/`, `snapshots/`, or `hardware/` by hand. Changes to `scripts/publish.py`, its tests, the schema, and the docs are welcome. Run `python3 -m unittest discover -s scripts -p 'test_*.py'` before opening a pull request. To add ratings, rate models in Toskar.
+The data here is published by a job, so don't edit the files under `ratings/`, `models/`, `snapshots/`, `benchmarks/`, or `hardware/` by hand. Changes to `scripts/publish.py`, its tests, the schema, and the docs are welcome. Run `python3 -m unittest discover -s scripts -p 'test_*.py'` before opening a pull request. To add ratings, rate models in Toskar.
 
 This repository is part of the [Toskar](https://github.com/yeixio/toskar-core) project, and its [Code of Conduct](https://github.com/yeixio/toskar-core/blob/main/CODE_OF_CONDUCT.md) and [governance](https://github.com/yeixio/toskar-core/blob/main/GOVERNANCE.md) apply. Look for issues labeled [good first issue](https://github.com/yeixio/toskar-model-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
