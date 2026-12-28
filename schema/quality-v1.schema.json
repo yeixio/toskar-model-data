@@ -86,6 +86,41 @@
               "additionalProperties": false
             }
           },
+          "areas": {
+            "type": "object",
+            "description": "The quality and reasoning sets' cases by what they ask for, each with how many passed. Rows from before have none",
+            "propertyNames": {
+              "enum": [
+                "lookup",
+                "direct",
+                "memory",
+                "making",
+                "honest",
+                "math",
+                "logic",
+                "multihop",
+                "trick"
+              ]
+            },
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "passed",
+                "of"
+              ],
+              "properties": {
+                "passed": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "of": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
           "seconds_per_question": {
             "type": "number",
             "minimum": 0
@@ -167,7 +202,9 @@
               },
               "devices": {
                 "type": "array",
-                "items": {"type": "string"},
+                "items": {
+                  "type": "string"
+                },
                 "description": "The GPUs it ran on"
               },
               "system_memory_bytes": {
